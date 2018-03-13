@@ -34,6 +34,8 @@ Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
 
 
 * ## Tutoriels:
+<br> Explication claires sur le fonctionnement de <strong>GitHub</strong> (durée: 15min) => [tryGit](https://try.github.io/levels/1/challenges/1)
+
 
 
 
