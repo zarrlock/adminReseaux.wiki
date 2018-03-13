@@ -1,8 +1,9 @@
-Bienvenue sur le Wiki de l'entreprise fictive "WoodyToys"
+## Bienvenue sur le Wiki de l'entreprise fictive "Woody Toys" du groupe 6!
+<br>
+<br>...dans le cadre du cours d'Administration système et réseaux II en 2ème année TI de l'[Ephec (LLN)](http://www.ephec.be/cours-du-jours/nos-formations/informatique-3).
+<br>Avec pour défi de réaliser le déploiement d'une infrastructure réseau en prenant en compte l’infrastructure DNS, Web, mail, VoIp et partage de fichiers, le tout sous [Docker](https://www.docker.com).
 
-Actualités:
-
-
+<br>
 ## Sommaire:
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki">Accueil</a>
@@ -28,3 +29,6 @@ Actualités:
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Jobs">Jobs</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Bonus">Bonus</a>
+<br>
+<br>## Infrastructure de l'entreprise "Woody Toys"
+<br>Situation actuelle
