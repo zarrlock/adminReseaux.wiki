@@ -15,7 +15,7 @@ Actualités:
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Mission-1:-Web-et-DNS">Mission 1: Web et DNS</a>
 <br>
-* <a href="https://github.com/zarrlock/adminReseaux/wiki/">Mission 2: Mail</a>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/Mission-2:-Mail">Mission 2: Mail</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/">Mission 3: VoIP (Partie 1)</a>
 <br>
