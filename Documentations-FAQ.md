@@ -30,6 +30,9 @@ Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
 <br>
 <br>Astuce 6: Pour installer le mode graphique sous Centos 7 cli => yum -y groups install 'GNOME Desktop'
 <br>Astuce 7: Pour démarrer l'interface graphique sous Centos 7 => startx
+<br>
+<br>Les commandes <strong>Docker</strong> utiles:
+<br>
 
 
 
