@@ -1,6 +1,6 @@
 ## Bienvenue sur le Wiki de l'entreprise fictive "Woody Toys"
 <br>
-<br>Ce Wiki représente une mise en pratique du cours d'Administration système et réseaux II de 2ème année TI de l'[Ephec (LLN)](http://www.ephec.be/cours-du-jours/nos-formations/informatique-3).
+<br>Ce Wiki représente une mise en pratique du cours d'Administration système et réseaux II de 2ème année TI de l'.
 <br>Avec pour défi de réaliser le déploiement d'une infrastructure réseau en prenant en compte l’infrastructure DNS, Web, mail, VoIp et de partage de fichiers, le tout sous [Docker](https://www.docker.com).
 <br>Ce petit tour d'horizon vous est proposé par Shantou François, Xavier et Christophe  formant le groupe 6
 
