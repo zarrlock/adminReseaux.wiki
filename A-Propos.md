@@ -1,4 +1,4 @@
-Dans le cadre d'une activité scolaire, ce projet a pour but de nous apprendre à concevoir et à réaliser en pratique toutes les étapes requises pour déployer une infrastructure réseau d'une entreprise fictive de jouets en bois "WoodyToys".
+Dans le cadre d'une activité scolaire, pour le cours d' "Administration système et réseaux II", un défi nous a été proposé.  Nous apprendre à concevoir et à réaliser, en pratique, toutes les étapes requises pour déployer une infrastructure réseau d'une entreprise fictive de jouets en bois appelée "WoodyToys".
 
 En début d'année 2018, un groupe de trois étudiants en informatique s'est réuni pour former le groupe 6.
 
@@ -8,7 +8,7 @@ L'équipe:
 * Christophe Leroy
 
 L'enseignante responsable du projet:
-* Mme V Vanden
+* Mme Virginie Van Den Schrieck
 
 Lien GitHub:
 [	https://github.com/zarrlock/adminReseaux](	https://github.com/zarrlock/adminReseaux)
