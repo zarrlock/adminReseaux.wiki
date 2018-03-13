@@ -2,7 +2,7 @@ Dans le cadre d'une activité scolaire, pour le cours d' "Administration systèm
 
 En début d'année 2018, un groupe de trois étudiants en informatique s'est réuni pour former le groupe 6.
 
-L'équipe:
+<br>L'équipe:
 * Francois Shantou
 * Xavier De Beck
 * Christophe Leroy
