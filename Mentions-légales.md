@@ -1,1 +1,1 @@
-Règlementation pour les site E-Commerce en Belgique:
+Règlementation pour les sites d'achats en ligne/d'E-Commerce en Belgique:
