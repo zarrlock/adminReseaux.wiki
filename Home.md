@@ -17,7 +17,7 @@ Actualités:
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Mission-2:-Mail">Mission 2: Mail</a>
 <br>
-* <a href="https://github.com/zarrlock/adminReseaux/wiki/">Mission 3: VoIP (Partie 1)</a>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/Mission-3:-VoIP-(Partie-1)">Mission 3: VoIP (Partie 1)</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/">Mission 4: VoIP (Partie 2)</a>
 <br>
