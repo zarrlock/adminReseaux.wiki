@@ -1,6 +1,6 @@
 Welcome to the adminReseaux wiki!
 
-Sommaire:
+## Sommaire:
 <br>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/Accueil">Accueil</a>
 <br>
