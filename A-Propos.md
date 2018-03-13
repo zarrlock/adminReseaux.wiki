@@ -1,1 +1,1 @@
-A propos
+Dans le cadre d'un apprentissage scolaire dans le domaine informatique, ce projet a pour but de nous apprendre à concevoir et à réaliser en pratique toutes les étapes requises pour deployer une infrastructure réseau d'une entreprise fictive.
