@@ -24,8 +24,12 @@ Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
 <br>Astuce 4: Afficher le répertoire courant => pwd
 <br>Astuce 5: Editeur de texte Vi ou Vim
 <br> Pour passer en mode insertion => i
+<br> Pour afficher les numéros de ligne => set nu
 <br> Pour quitter Vi sans sauver => touche esc puis q!
 <br> Pour sauver et quitter Vi   => touche esc puis wq!
+<br>
+<br>Astuce 6: Pour installer le mode graphique sous Centos 7 cli => yum -y groups install 'GNOME Desktop'
+<br>Astuce 7: Pour démarrer l'interface graphique sous Centos 7 => startx
 
 
 
