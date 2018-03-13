@@ -1,9 +1,9 @@
-Documentations:
+* Documentations:
 
 
 
-Tutoriels:
+* Tutoriels:
 
 
 
-Trouvez les réponses à vos questions:
+* Trouvez les réponses à vos questions:
