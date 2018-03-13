@@ -4,13 +4,13 @@ Les commandes **GitHub** utiles:
 
 <br>
 Les commandes **Linux** utiles: 
-Donne la liste des fichiers du répertoire courant => ls -l
-Change les permissions (à condition qu'on soit le propriétaire) => chmod perm
+<br>Donne la liste des fichiers du répertoire courant => ls -l
+<br>Change les permissions (à condition qu'on soit le propriétaire) => chmod perm
 
 <br>
 Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
-Wildcards: remplace 1 et 1 seul caractère, n'importe lequel => ? 
-Wildcards: remplace 1 des caractères entre crochets
+<br>Wildcards: remplace 1 et 1 seul caractère, n'importe lequel => ? 
+<br>Wildcards: remplace 1 des caractères entre crochets
 
 
 
