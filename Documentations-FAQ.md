@@ -1,7 +1,13 @@
 * ## Documentations:
 <br>
 Les commandes <strong>GitHub</strong> utiles:
+<br>Pour afficher l'état d'un dépôt => git status
+<br>Pour cloner un dépôt existant => git clone [adresse du site du projet]
+<br>[recevoir] Pour télécharger des modifications crées par d'autres => git pull
+<br>Pour valider des modifications => git commit -m "commentaire"
+<br>[envoyer] Pour envoyer ses fichiers sur un dépôt => git push
 
+<br>
 <br>
 Les commandes et astuces <strong>Linux</strong> utiles: 
 <br>Donne la liste détaillée des fichiers du répertoire courant  (bleu = répertoire, gris = noms de fichiers) => ls -l
@@ -16,6 +22,10 @@ Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
 <br>Astuce 2: Linux est case sensitive (càd une commande avec, par exemple, un "a" est différente qu'avec un "A")
 <br>Astuce 3: Pour quitter un terminal => exit ou  ctrl+d
 <br>Astuce 4: Afficher le répertoire courant => pwd
+<br>Astuce 5: Editeur de texte Vi ou Vim
+<br> Pour passer en mode insertion => i
+<br> Pour quitter Vi sans sauver => touche esc puis q!
+<br> Pour sauver et quitter Vi   => touche esc puis wq!
 
 
 
