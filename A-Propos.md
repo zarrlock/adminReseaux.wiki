@@ -12,4 +12,4 @@ L'enseignante responsable du projet:
 <br>
 <br>
 Lien GitHub:
-[github.com/zarrlock/adminReseaux](https://github.com/zarrlock/adminReseaux)
+<link href="https://github.com/zarrlock/adminReseaux">
