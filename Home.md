@@ -34,3 +34,7 @@
 <br>
 <br><h2>Infrastructure de l'entreprise "Woody Toys"</h2>
 <br>Situation actuelle
+<br>
+<br>Schéma logique
+<br>
+<br>Schéma physique
