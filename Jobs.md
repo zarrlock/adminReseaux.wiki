@@ -1,3 +1,5 @@
+## Simulation fictive d'annonces de recrutement:
+
 Annonce numéro 00001:  recherche étudiant(e)s pour cet été 2018
 <br>WT recrute des trois étudiant(e)s enthousiastes pour son siège.
 <br>**Fonctions**
