@@ -38,6 +38,7 @@ Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
 
 * ## Tutoriels:
 <br> Explication claires sur le fonctionnement de <strong>GitHub</strong> (durée: 15min) => [tryGit](https://try.github.io/levels/1/challenges/1)
+<br>
 <br>Sous Ubuntu 17.10, lorsqu'on est dans une phase de développement et de tests, petit tuto anglais pour désactiver le verouillage automatique de la session apres x temps d'inactivité => [How to Disable Ubuntu 17.10 Lock Screen](https://websiteforstudents.com/disable-ubuntu-17-10-lock-screen/) | "Confidentialité" puis "Verrouillage de l'écran"
 <br>Rmq: Ne pas oubliez de le réactiver quand on a fini les tests pour des questions de sécurité.
 <br>
