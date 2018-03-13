@@ -1,4 +1,7 @@
-Welcome to the adminReseaux wiki!
+Bienvenue sur le Wiki de l'entreprise fictive "WoodyToys"
+
+Actualités:
+
 
 ## Sommaire:
 <br>
