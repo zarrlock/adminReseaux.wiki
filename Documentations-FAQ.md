@@ -1,9 +1,9 @@
 * ## Documentations:
 <br>
-Les commandes **GitHub** utiles:
+Les commandes GitHub utiles:
 
 <br>
-Les commandes **Linux** utiles: 
+Les commandes Linux utiles: 
 <br>Donne la liste des fichiers du répertoire courant => ls -l
 <br>Change les permissions (à condition qu'on soit le propriétaire) => chmod perm
 
