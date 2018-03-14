@@ -10,6 +10,8 @@
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki">Accueil</a>
 <br>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/Remerciements">Remerciements</a>
+<br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/A-Propos">A Propos</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Mentions-l%C3%A9gales">Mentions légales</a>
@@ -34,7 +36,6 @@
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Bonus">Bonus</a>
 <br>
-* <a href="https://github.com/zarrlock/adminReseaux/wiki/Remerciements">Remerciements</a>
 <br>
 <br><h2>Infrastructure de l'entreprise "Woody Toys"</h2>
 <br>Situation actuelle
