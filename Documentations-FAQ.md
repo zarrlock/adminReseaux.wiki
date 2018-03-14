@@ -15,21 +15,21 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>
 Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  <code> * </code>
 <br>Wildcards: remplace 1 et 1 seul caractère, n'importe lequel => <code> ? </code>
-<br>Wildcards: remplace 1 des caractères entre crochets => []
+<br>Wildcards: remplace 1 des caractères entre crochets => <code> [ ] </code>
 <br>
 <br>Astuce 1: Linux en cli = linux en ligne de commandes
 <br>Astuce 2: Linux est case sensitive (càd une commande avec, par exemple, un "a" est différente qu'avec un "A")
-<br>Astuce 3: Pour quitter un terminal => exit ou  ctrl+d
-<br>Astuce 4: Afficher le répertoire courant => pwd
+<br>Astuce 3: Pour quitter un terminal => <code>exit</code> ou  <code>ctrl+d</code>
+<br>Astuce 4: Afficher le répertoire courant => <code>pwd</code>
 <br>Astuce 5: Editeur de texte Vi ou Vim
-<br> Pour passer en mode insertion => i
-<br> Pour afficher les numéros de ligne => set nu
-<br> Pour quitter Vi sans sauver => touche esc puis q!
-<br> Pour sauver et quitter Vi   => touche esc puis wq!
+<br> Pour passer en mode insertion => <code>i</code>
+<br> Pour afficher les numéros de ligne => <code>set nu</code>
+<br> Pour quitter Vi sans sauver => touche esc puis <code>q!</code>
+<br> Pour sauver et quitter Vi   => touche esc puis <code>wq!</code>
 <br>
-<br>Astuce 6: Pour installer le mode graphique sous Centos 7 cli => yum -y groups install 'GNOME Desktop'
-<br>Astuce 7: Pour démarrer l'interface graphique sous Centos 7 => startx
-<br>Astuce 8: Sous Ubuntu 17.10, en mode interface graphique, pour afficher les fichiers cachés => ctrl+h
+<br>Astuce 6: Pour installer le mode graphique sous Centos 7 cli => <code>yum -y groups install 'GNOME Desktop'</code>
+<br>Astuce 7: Pour démarrer l'interface graphique sous Centos 7 => <code>startx</code>
+<br>Astuce 8: Sous Ubuntu 17.10, en mode interface graphique, pour afficher les fichiers cachés => <code>ctrl+h</code>
 <br>
 <br>Les commandes <strong>Docker</strong> utiles:
 <br>
