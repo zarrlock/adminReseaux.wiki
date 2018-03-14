@@ -10,6 +10,8 @@ Cette mission 0 sert à se familiariser avec des environnements réseaux (tels q
 on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un VPS:
 <a target="_blank" href="https://www.youtube.com/watch?v=3sZOPZaW55k">Tout savoir sur les VPS OVH en moins de 4 minutes</a>
 <br>
+<br><blockquote>Pour ce projet, l'école nous a fournis des VPS de chez OVH.
+Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blockquote>
 <br>
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
