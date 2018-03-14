@@ -1,4 +1,5 @@
-Au cours de cette mission 1, il nous est demandé de concevoir 
+Au cours de cette mission 1, il nous est demandé de concevoir une infrastructure Web et DNS.
+
 
 
 Objectifs à atteindre:
