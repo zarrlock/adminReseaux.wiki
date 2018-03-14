@@ -1,6 +1,7 @@
 Mission 0: Intro à Docker et VPS
 
 Pour commencer, en complément du cours de Mme Virginie Van Den Schrieck, nous vous proposons de faire un petit passage sur wikipédia:
+<br>![Logo de Docker (src Wikipedia)](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png)
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>
 <br><a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">Qu'est-ce qu'un VPS?</a>
 <br>Qu'est-ce qu'une clé ssh?
