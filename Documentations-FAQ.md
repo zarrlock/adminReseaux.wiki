@@ -9,7 +9,8 @@
 <br>
 <br>
 Les commandes et astuces <strong>Linux</strong> utiles: 
-<blockquote><br>Donne la liste détaillée des fichiers du répertoire courant  (bleu = répertoire, gris = noms de fichiers) => <code>ls -l</code>
+<blockquote><br>Donne la liste détaillée des fichiers du répertoire courant  
+<br>(bleu = répertoire, gris = noms de fichiers) => <code>ls -l</code>
 <br>Change les permissions (à condition qu'on soit le propriétaire) => <code>chmod perm</code></blockquote>
 <br>
 <br>
