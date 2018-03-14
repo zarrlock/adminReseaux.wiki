@@ -7,9 +7,10 @@ Pour commencer, en complément du cours de Mme Virginie Van Den Schrieck, nous v
 <br>
 <br><a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">Qu'est-ce qu'un VPS?</a>
 <br>
-<br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>
-<br>
 <br>Avec ces mots clés dans Google: "que faire lorsqu'on recoit son VPS ovh",
 <br>on arrive sur cette vidéo (datant de 2014) de chez OVH  qui explique les possibilités d'un VPS:
 <a target="_blank" href="https://www.youtube.com/watch?v=3sZOPZaW55k">Tout savoir sur les VPS OVH en moins de 4 minutes</a>
+<br>
+<br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>
+<br>
 
