@@ -45,6 +45,17 @@ Objectifs à atteindre:
 <br>* 1.5.6) Demo du  déploiement de la solution adoptée
 <br>* 1.5.7) Reflexion sur le monitoring des services déployés (procédure éventuellement automatisée)
 <br>
+<br>Mission 1: 08) Github => Wiki (avec procédure d'installations + doc + liens + tutos ... + rapport client et tech)
+<br>- Le wiki est bien structuré
+<br>- Le wiki reprend les schémas réseaux et les rapports remis
+<br>- Le wiki a une section pour chaque service
+<br>- Pour chaque service, une page explique comment l’installer
+<br>- Pour chaque service, une page explique comment le conﬁgurer
+<br>- Pour chaque service, une page explique comment le maintenir
+(ajout d’utilisateur, etc.)
+<br>- Pour chaque service, une page explique comment s’assurer qu’il fonctionne (procédure de validation voire de monitoring) (repris du rapport technique)
+<br>- Pour chaque service, une page indique où trouver de l’information de troubleshooting en cas de problème (logs, etc.)
 <br>
 <br>
-<br>GitHub
+<br>
+<br>
