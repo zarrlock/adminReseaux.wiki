@@ -27,7 +27,8 @@ Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  <code> * 
 <br> Pour quitter Vi sans sauver => touche esc puis <code>q!</code>
 <br> Pour sauver et quitter Vi   => touche esc puis <code>wq!</code>
 <br>
-<br>Astuce 6: Pour installer le mode graphique sous Centos 7 cli => <code>yum -y groups install 'GNOME Desktop'</code>
+<br>Astuce 6: Pour installer le mode graphique sous Centos 7 cli => 
+<br><code>yum -y groups install 'GNOME Desktop'</code>
 <br>Astuce 7: Pour démarrer l'interface graphique sous Centos 7 => <code>startx</code>
 <br>Astuce 8: Sous Ubuntu 17.10, en mode interface graphique, pour afficher les fichiers cachés => <code>ctrl+h</code>
 <br>
