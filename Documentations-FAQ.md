@@ -1,6 +1,6 @@
 * ## Documentations:
 <br>Les commandes <strong>GitHub</strong> utiles:
-<br>Pour afficher l'état d'un dépôt =>  <div style="font-size: 28px; background-color: #4db8ff;border-style: dashed;">git status</div>
+<br>Pour afficher l'état d'un dépôt =>  git status
 <br>Pour cloner un dépôt existant => git clone [adresse du site du projet]
 <br>[recevoir] Pour télécharger des modifications crées par d'autres => git pull
 <br>Pour valider des modifications => git commit -m "commentaire"
