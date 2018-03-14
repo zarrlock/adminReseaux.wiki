@@ -1,4 +1,4 @@
-* ## Documentations:
+* ## Documentations et astuces:
 <br>Les commandes <strong>GitHub</strong> utiles:
 <blockquote><br>Pour afficher l'état d'un dépôt =>  <code>git status</code>
 <br>Pour cloner un dépôt existant => <code>git clone [ adresse du site du projet ]</code>
