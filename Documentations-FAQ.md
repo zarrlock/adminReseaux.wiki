@@ -1,7 +1,7 @@
 * ## Documentations:
 <br>Les commandes <strong>GitHub</strong> utiles:
 <br>Pour afficher l'état d'un dépôt =>  <code>git status</code>
-<br>Pour cloner un dépôt existant => <code>git clone [adresse du site du projet]</code>
+<br>Pour cloner un dépôt existant => <code>git clone [ adresse du site du projet ]</code>
 <br>[recevoir] Pour télécharger des modifications crées par d'autres => <code>git pull</code>
 <br>Pour valider des modifications => <code>git commit -m "commentaire"</code>
 <br>[envoyer] Pour envoyer ses fichiers sur un dépôt => <code>git push</code>
