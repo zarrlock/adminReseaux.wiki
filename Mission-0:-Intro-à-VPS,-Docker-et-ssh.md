@@ -1,9 +1,9 @@
 Cette mission 0 sert à se familiariser avec des environnements réseaux (tels que les VPS), à comprendre les bases du fonctionnement de l'outil Docker et à mieux mettre en place une sécurité ssh.
 
-En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous proposons de faire un petit passage sur wikipédia:
+
 <br>
 <br>
-<br><a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">Qu'est-ce qu'un VPS?</a>
+<br><a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">Qu'est-ce qu'un VPS?</a>*
 <br>
 <br>Avec ces mots clés dans Google: <blockquote>"que faire lorsqu'on recoit son VPS ovh"</blockquote>
 on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un VPS:
@@ -14,6 +14,7 @@ on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un 
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>
 <br>
 <br>
-<br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>
+<br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>*
 <br>
+<br>*<blockquote>En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous redirigeons vers le site de wikipédia.</blockquote>
 
