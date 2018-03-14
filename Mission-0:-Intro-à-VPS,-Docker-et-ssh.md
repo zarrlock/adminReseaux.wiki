@@ -2,7 +2,7 @@ Cette mission 0 sert à se familiariser avec des environnements réseaux (tels q
 
 
 <br>
-<br>
+<br>![https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png](Logo de Docker (source Wikipedia))
 <br><a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">Qu'est-ce qu'un VPS?</a>*
 <br>
 <br>Avec ces mots clés dans Google: <blockquote>"que faire lorsqu'on recoit son VPS ovh"</blockquote>
