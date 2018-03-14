@@ -8,7 +8,7 @@ En complément du cours d'"Administration système et réseaux II" de Mme Virgin
 <br><a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">Qu'est-ce qu'un VPS?</a>
 <br>
 <br>Avec ces mots clés dans Google: <blockquote>"que faire lorsqu'on recoit son VPS ovh"</blockquote>
-<br>,on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un VPS:
+on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un VPS:
 <a target="_blank" href="https://www.youtube.com/watch?v=3sZOPZaW55k">Tout savoir sur les VPS OVH en moins de 4 minutes</a>
 <br>
 <br>![Logo de Docker (src Wikipedia)](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png)
