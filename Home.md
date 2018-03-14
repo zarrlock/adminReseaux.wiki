@@ -34,6 +34,8 @@
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Bonus">Bonus</a>
 <br>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/Bonus">Remerciements</a>
+<br>
 <br><h2>Infrastructure de l'entreprise "Woody Toys"</h2>
 <br>Situation actuelle
 <br>
