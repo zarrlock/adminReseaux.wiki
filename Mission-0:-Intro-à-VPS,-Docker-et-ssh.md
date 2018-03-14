@@ -1,5 +1,3 @@
-Mission 0: Intro à VPS, Docker et ssh
-
 Cette mission 0 sert à se familiariser avec des environnements réseaux (tels que les VPS), à comprendre les bases du fonctionnement de l'outil Docker et à mieux mettre en place une sécurité ssh.
 
 En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous proposons de faire un petit passage sur wikipédia:
