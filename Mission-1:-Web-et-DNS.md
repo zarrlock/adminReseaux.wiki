@@ -22,6 +22,28 @@ Objectifs à atteindre:
 <br>* 1.1.7)L’architecture est sécurisée (DMZ)
 <br>* 1.1.8)BONUS : Le script d’audit DockerBench a été utilisé pour vériﬁer la sécurité du Container et cette dernière est ajustée en fonction
 <br>
+<br>Mission 1: 04) DNS
+<br>
+<br>Mission 1: 05) WEB
+<br>
+<br>Mission 1: 06) Rapport pour le Client | (2 à 3 pages maximum)
+<br>- La forme du rapport est correcte (orthographe/style)
+<br>- Le rapport est rédigé dans un langage compréhensible par le client
+<br>- Le cahier des charges est complet et bien rédigé
+<br>- Une deuxième section traduit le CdC en langage informatique et quantiﬁe éventuellement les besoins
+<br>- Les alternatives possibles sont listées et comparées pour chaque service (ex : webdav vs smb)
+<br>- La solution choisie est présentée et argumentée pour chaque service
+<br>- Un état des lieux de ce qui fonctionne ou non est donné + estimation du temps nécessaire pour ﬁnaliser
+<br>- Le client est informé des possibilités d’ajustement du produit (ajout/retrait d’utilisateurs par ex.) et des nécessités en maintenance
+<br>
+<br>Mission 1: 07) Rapport Technique | pour notre professeur
+<br>1.5.1) Schémas réseaux logique
+<br>* 1.5.2) Schémas réseaux physique
+<br>* 1.5.3) Problèmes techniques rencontrés (et leur solution en cas de succès)
+<br>* 1.5.4) une note sur la sécurité mise en place (VPS)
+<br>* 1.5.5) une note sur la sécurité des services implémentés
+<br>* 1.5.6) Demo du  déploiement de la solution adoptée
+<br>* 1.5.7) Reflexion sur le monitoring des services déployés (procédure éventuellement automatisée)
 <br>
 <br>
 <br>
