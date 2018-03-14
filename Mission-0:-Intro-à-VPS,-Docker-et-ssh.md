@@ -14,7 +14,7 @@ on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un 
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
 <br>Docker est un système de virtualisation par conteneur. Chaque conteneur est indépendant l'un de l'autre, comme un bac à sable ("sandbox") avec ses propres processus, sa propre arborescence, sa propre interface réseau. Ce système est réputé pour être peu gourmand en mémoire, pour avoir de bonnes performances et permettre une élasticité (seuls les services nécessaire tournent).
-<br><blockquote>Lien vers le site officiel de:<a href="https://www.docker.com">Docker</a></blockquote>
+<br><blockquote>Lien vers le site officiel de: <a href="https://www.docker.com">Docker</a></blockquote>
 <br>
 <br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>*
 <br>
