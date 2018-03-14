@@ -20,5 +20,5 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>
 <br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>*
 <br>
-<br><blockquote>*En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous redirigeons vers le site de wikipédia.|<a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">VPS</a>|<a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Docker</a>|<a href="https://fr.wikipedia.org/wiki/Secure_Shell">ssh</a></blockquote>
+<br><blockquote>*En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous redirigeons vers le site de wikipédia.| <a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">VPS</a> | <a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Docker</a> | <a href="https://fr.wikipedia.org/wiki/Secure_Shell">ssh</a></blockquote>
 
