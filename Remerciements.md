@@ -8,6 +8,5 @@ Merci à:
 - notre enseignante Mme Virginie Van Den Schrieck
 - aux collègues de classe (Adrien, Steve, Simon ...)
 - aux proches (Noah, Lucas, Marine ...)
-- *
 
 Le groupe 6,
