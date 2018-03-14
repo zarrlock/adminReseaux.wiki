@@ -1,3 +1,6 @@
+Au cours de cette mission 1, il nous est demandé de concevoir 
+
+
 Objectifs à atteindre:
 
 <br><code> [V] </code>Mission 0: 00) Analyse du projet | organisation | répartition des activités => sur Trello Done
