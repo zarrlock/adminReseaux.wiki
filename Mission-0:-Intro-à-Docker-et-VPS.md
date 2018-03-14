@@ -1,9 +1,11 @@
 Mission 0: Intro à Docker et VPS
 
+Pour commencer, en complément du cours de Mme ,nous vous proposons de faire un petit passage sur wikipédia:
+Qu'est ce que Docker?
+Qu'est-ce qu'un VPS?
+Qu'est-ce qu'une clé ssh?
 
-Pour en savoir un peu plus sur ce qu'est un VPS: 
-
-Avec ces mots clés dans Google: "que faire lorsqu'on recoit son VPS ovh",
-on arrive sur cette vidéo (de 2014) de chez OVH  qui explique les possibilités d'un VPS:
+<br>Avec ces mots clés dans Google: "que faire lorsqu'on recoit son VPS ovh",
+<br>on arrive sur cette vidéo (datant de 2014) de chez OVH  qui explique les possibilités d'un VPS:
 https://www.youtube.com/watch?v=3sZOPZaW55k
 Tout savoir sur les VPS en moins de 4 minutes
