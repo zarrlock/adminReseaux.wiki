@@ -50,7 +50,7 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 
 
 * ## FAQ - Question fréqemment posées:
-<br>- Guide d'utilisation rapide
+<br><blockquote>- Guide d'utilisation rapide
 <br>- Guide d'utilisation avancé
 <br>- Les emails ne s'envoient pas.
 <br>- Les fichiers sont illisibles
@@ -62,4 +62,4 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>- Comment restaurer un point de sauvegarde d'un service?
 <br>- Existe-t-il des outils de monitoring et debuggage?
 <br>- Sécurité et mot de passe des utilisateurs, groupes
-<br>- Impossibilité de réaliser une mise à jour/maintenance des services 
+<br>- Impossibilité de réaliser une mise à jour/maintenance des services </blockquote>
