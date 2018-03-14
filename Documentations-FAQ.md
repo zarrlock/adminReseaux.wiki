@@ -1,20 +1,20 @@
 * ## Documentations:
 <br>Les commandes <strong>GitHub</strong> utiles:
 <br>Pour afficher l'état d'un dépôt =>  <code>git status</code>
-<br>Pour cloner un dépôt existant => git clone [adresse du site du projet]
-<br>[recevoir] Pour télécharger des modifications crées par d'autres => git pull
-<br>Pour valider des modifications => git commit -m "commentaire"
-<br>[envoyer] Pour envoyer ses fichiers sur un dépôt => git push
+<br>Pour cloner un dépôt existant => <code>git clone [adresse du site du projet]</code>
+<br>[recevoir] Pour télécharger des modifications crées par d'autres => <code>git pull</code>
+<br>Pour valider des modifications => <code>git commit -m "commentaire"</code>
+<br>[envoyer] Pour envoyer ses fichiers sur un dépôt => <code>git push</code>
 
 <br>
 <br>
 Les commandes et astuces <strong>Linux</strong> utiles: 
-<br>Donne la liste détaillée des fichiers du répertoire courant  (bleu = répertoire, gris = noms de fichiers) => ls -l
-<br>Change les permissions (à condition qu'on soit le propriétaire) => chmod perm
+<br>Donne la liste détaillée des fichiers du répertoire courant  (bleu = répertoire, gris = noms de fichiers) => <code>ls -l</code>
+<br>Change les permissions (à condition qu'on soit le propriétaire) => <code>chmod perm</code>
 <br>
 <br>
-Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  *
-<br>Wildcards: remplace 1 et 1 seul caractère, n'importe lequel => ? 
+Wildcards: remplace 0,1 ou plusieurs caractères, n'importe lequel =>  <code> * </code>
+<br>Wildcards: remplace 1 et 1 seul caractère, n'importe lequel => <code> ? </code>
 <br>Wildcards: remplace 1 des caractères entre crochets => []
 <br>
 <br>Astuce 1: Linux en cli = linux en ligne de commandes
