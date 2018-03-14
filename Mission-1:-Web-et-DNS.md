@@ -14,13 +14,13 @@ Objectifs à atteindre:
 <br>
 <br>Mission 1: 03) VPS
 <br>* 1.1.1) Tous les VPS ont l’authentiﬁcation par clé sur un utilisateur non privilégié
-<br>* 1.1.2)Tous les VPS ont un accès par clé pour vvandens
+<br>* 1.1.2) Tous les VPS ont un accès par clé pour vvandens
 <br>* 1.1.3) Tous les VPS refusent l’accès SSH en root
-<br>* 1.1.4)Fail2Ban est installé
+<br>* 1.1.4) Fail2Ban est installé
 <br>* 1.1.5) Seuls les ports correspondant aux services demandés sont ouverts (nmap)
-<br>* 1.1.6)Un ﬁrewall est mis en place et est correctement sécurisé
-<br>* 1.1.7)L’architecture est sécurisée (DMZ)
-<br>* 1.1.8)BONUS : Le script d’audit DockerBench a été utilisé pour vériﬁer la sécurité du Container et cette dernière est ajustée en fonction
+<br>* 1.1.6) Un ﬁrewall est mis en place et est correctement sécurisé
+<br>* 1.1.7) L’architecture est sécurisée (DMZ)
+<br>* 1.1.8) BONUS : Le script d’audit DockerBench a été utilisé pour vériﬁer la sécurité du Container et cette dernière est ajustée en fonction
 <br>
 <br>Mission 1: 04) DNS
 <br>
@@ -37,7 +37,7 @@ Objectifs à atteindre:
 <br>- Le client est informé des possibilités d’ajustement du produit (ajout/retrait d’utilisateurs par ex.) et des nécessités en maintenance
 <br>
 <br>Mission 1: 07) Rapport Technique | pour notre professeur
-<br>1.5.1) Schémas réseaux logique
+<br>* 1.5.1) Schémas réseaux logique
 <br>* 1.5.2) Schémas réseaux physique
 <br>* 1.5.3) Problèmes techniques rencontrés (et leur solution en cas de succès)
 <br>* 1.5.4) une note sur la sécurité mise en place (VPS)
@@ -70,7 +70,6 @@ Objectifs à atteindre:
 <br>- Les étudiants ont une utilisation avancée de Docker (ex : Docker Swarm, Kubernetes, …)
 <br>
 <br>Mission 1: 10) Github => backup | nos images sur DockerHub
-<br>
 <br>Les conﬁgs sont claires et commentées
 <br>Un commit sur un dockerﬁle résulte en un nouveau build de l’image correspondante sur le Docker Hub
 <br>
