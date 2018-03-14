@@ -45,6 +45,8 @@ Objectifs à atteindre:
 <br>* 1.5.6) Demo du  déploiement de la solution adoptée
 <br>* 1.5.7) Reflexion sur le monitoring des services déployés (procédure éventuellement automatisée)
 <br>
+<br>Le groupe a un GitHub => Done
+<br>
 <br>Mission 1: 08) Github => Wiki (avec procédure d'installations + doc + liens + tutos ... + rapport client et tech)
 <br>- Le wiki est bien structuré
 <br>- Le wiki reprend les schémas réseaux et les rapports remis
@@ -57,5 +59,18 @@ Objectifs à atteindre:
 <br>- Pour chaque service, une page indique où trouver de l’information de troubleshooting en cas de problème (logs, etc.)
 <br>
 <br>
+<br>Mission 1: 09) Github => mettre les fichiers de config de deploiement | Dockerfile
+<br>Fichiers de config neécessaire pour le déploiement du réseau sur un ou plusieurs VPS + commentaires (Dockerfile et fichiers de configs spécifiques aux services)
+<br>- Le groupe a mis les conﬁgs de chaque service sur le compte GitHub
+<br>- Les conﬁgs sont claires et commentées
+<br>- Un commit sur un dockerﬁle résulte en un nouveau build de l’image correspondante sur le Docker Hub
+<br>- Les étudiants utilisent des Dockerﬁle pour générer les images de leurs containers
+<br>- Une modiﬁcation de la conﬁguration donne lieu à un nouveau build d’image
+<br>- Les données sont accessibles facilement dans les containers (volumes), par ex. pour le contenu des sites web
+<br>- Les étudiants ont une utilisation avancée de Docker (ex : Docker Swarm, Kubernetes, …)
 <br>
+<br>Mission 1: 10) Github => backup | nos images sur DockerHub
+<br>
+<br>Les conﬁgs sont claires et commentées
+<br>Un commit sur un dockerﬁle résulte en un nouveau build de l’image correspondante sur le Docker Hub
 <br>
