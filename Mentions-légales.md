@@ -1,6 +1,6 @@
 ## Règlementation pour les sites d'achats en ligne/d'E-Commerce en Belgique:
 
-* Les informations qui doivent apparaître sur le site
+* Les informations du produit doivent apparaître sur le site.
 * Le prix
 * La commande en ligne
 * Les méthodes de paiement
@@ -9,7 +9,7 @@
 * La garantie et le service après-vente
 * La résolution de litiges
 * La protection de la vie privée
-* Les sponsors, les promotions, les concours et la publicités
+* Les sponsors, les promotions, les concours et la publicité
 * Les normes et les labels
 * La sécurité du site
 
