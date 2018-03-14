@@ -5,8 +5,9 @@ Leurs conseils, leurs disponibilités, leurs suggestions ont été les bienvenue
 Merci à:
 
 - l'équipe professorale IT de l'Ephec
-- notre enseignante Mme
+- notre enseignante Mme Virginie Van Den Schrieck
 - aux collègues de classe (Adrien, Steve, Simon ...)
 - aux proches (Noah, Lucas, Marine ...)
+- *
 
 Le groupe 6,
