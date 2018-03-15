@@ -54,6 +54,7 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>
 <br>- En raison de la présence d'Ubuntu Server 14.04 ou 16.04 (64bits) sur le vps, ceci peut-être utile... | Lien vers la documentation française d': <a href="https://help.ubuntu.com/lts/serverguide/index.html">Ubuntu Server</a>
 <br>
+<br>Securité:<a href="https://usn.ubuntu.com/?_ga=2.45738724.110110290.1521076265-243743702.1520284474">Ubuntu | Note sur la sécurité</a>
 <br>Maintenance:
 <br><img src="https://www.ovh.com/fr/news/logos/normal/logo-ovh-72DPI.png" alt="ovh logo" height="100">
 <br>
