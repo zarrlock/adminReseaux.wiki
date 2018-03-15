@@ -5,7 +5,7 @@ Ce projet a été concrétisé avec le soutien de plusieurs personnes.
 Merci à:
 
 - l'équipe professorale IT de l'Ephec
-- notre enseignante Mme Virginie Van Den Schrieck
+- notre enseignante Mme Virginie Van den Schrieck
 - aux collègues de classe (Adrien, Steve, Simon ...)
 - aux proches (Noah, Lucas, Marine ...)
 
