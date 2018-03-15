@@ -39,8 +39,7 @@
 <br>
 <br><h2>Infrastructure de l'entreprise "Woody Toys"</h2>
 <br>Situation actuelle:
-<br>Quelques enfants, parmis nos familles proches, ont été interrogés sur ce qu'ils pensaient des jouets en bois:
-<blockquote>Noah, 10 ans, trouve que "les jeux en bois sont nettement plus solides que nos jeux en plastiques."</blockquote>
+<br>
 <br>
 <br><blockquote>Lucas, 5 ans, trouve que "..."</blockquote>
 <br>
