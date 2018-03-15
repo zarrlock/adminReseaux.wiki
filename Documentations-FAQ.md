@@ -47,7 +47,8 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>
 <br>
 * ## Liens utiles:
-<br><blockquote>- Lien vers leur site officiel de la documentation sur : <a href="https://docs.docker.com/">docker</a></blockquote>
+<br><blockquote>- Lien vers leur site officiel de la documentation sur : <a href="https://docs.docker.com/">docker</a>
+<br>- En raison de la présence d'Ubuntu Server 14.04 ou 16.04 (64bits) sur le vps, ceci peut-être utile... | Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 
 
 
