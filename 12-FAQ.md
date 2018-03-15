@@ -6,9 +6,12 @@
 <br>- Guide d'utilisation avancé
 <br>
 <br>- Qu'est-ce qu'un VPS?
+<br><blockquote>VPS signifie "Virtual Private Server" (en anglais) ou "Serveur dédié virtuel" et consiste en une division en plusieurs serveurs virtuels indépendants (avec chacuns des caractéristiques d'un serveur dédié). </blockquote>
 <br>- Comment puis-je me connecter à mon vps?
-<br>- Qu'est-ce qu'un conteneur Docker?
+<br>- Qu'est-ce que Docker?
+<br><blockquote>Docker est un système de virtualisation par conteneur. Chaque conteneur est indépendant l'un de l'autre, comme un bac à sable ("sandbox") avec ses propres processus, sa propre arborescence, sa propre interface réseau. Ce système est réputé pour être peu gourmand en mémoire, pour avoir de bonnes performances et permettre une élasticité (seuls les services nécessaire tournent).</blockquote>
 <br>- Qu'est-ce que le ssh?
+<br><blockquote>Le ssh est un protocole de communication sécurisé nécessitant un échange de clés (privées et publiques) de chiffrement en début d'une connexion. Ensuite, les segments TCP sont authentifiés et chiffrés.</blockquote>
 <br>
 <br>- Qu'est-ce qu'une infrastructure WEB?
 <br>- Quelle est la différence entre un site statique et dynamique?
