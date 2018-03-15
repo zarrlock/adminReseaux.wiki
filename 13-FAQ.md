@@ -6,6 +6,7 @@
 <br>- Guide d'utilisation avancé
 <br>
 <br>- Qu'est-ce qu'un VPS?
+<br>- Comment puis-je me connecter à mon vps?
 <br>- Qu'est-ce qu'un conteneur Docker?
 <br>- Qu'est-ce que le ssh?
 <br>
