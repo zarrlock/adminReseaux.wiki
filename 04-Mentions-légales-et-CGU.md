@@ -1,5 +1,5 @@
 <br><blockquote><img src="https://www.docker.com/sites/default/files/mono-horizontal.png" alt="Logo de Docker">
-<br>Règlements à propos de l'usage du logo: <a href="https://www.docker.com/brand-guidelines">Docker</a></blockquote>
+<br>Règlements à propos de l'usage des images et logo: <a href="https://www.docker.com/brand-guidelines">Docker</a></blockquote>
 
 
 ## Règlementation pour les sites d'achats en ligne/d'E-Commerce en Belgique:
