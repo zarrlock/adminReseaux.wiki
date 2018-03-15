@@ -24,7 +24,7 @@ Gouvernement belge => code du droit économique:
 [http://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel](http://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel)
 
 <div id="cgu">CGU</div>
-## Conditions Générales d'Utilisation:
+<h2>Conditions Générales d'Utilisation:</h2>
 
 La CGU doit être facilement accessible pour les utilisateurs en proposant une case à cocher "J'ai lu et j’accepte les conditions générales d'utilisation".
 
