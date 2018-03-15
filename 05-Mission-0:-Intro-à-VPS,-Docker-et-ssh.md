@@ -16,7 +16,9 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><img src="https://docs.ovh.com/cz/cs/vps/zaciname-s-vps/images/reinstall_menu.png" height="180" alt="ovh choix de l os">
 <br>| Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 <br>
-<br><blockquote>Pour des questions de sécurité, le premier réflexe à avoir est de vérifier la version de son Ubuntu en tapant:    | Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
+<br><blockquote>
+<br>Pour des questions de sécurité, le premier réflexe à avoir sur son docker est de vérifier la version d'Ubuntu en tapant:    
+En effet, régulièrement des failles peuvent apparaître dont la toute récente faille Spectre et Meltdown qui touche la couche hardware des serveurs et ordinateurs | Lien vers la documentation française d': <a href="https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown">Ubuntu Security</a></blockquote>
 <br>
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)" height="85">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
