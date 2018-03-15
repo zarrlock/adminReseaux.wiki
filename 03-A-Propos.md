@@ -7,7 +7,7 @@ Dans le cadre d'une activité scolaire, pour le cours d' "Administration systèm
 * Christophe Leroy
 
 L'enseignante responsable du projet:
-* Mme Virginie Van Den Schrieck
+* Mme Virginie Van den Schrieck
 <br>
 <br>
 Lien GitHub:
