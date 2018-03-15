@@ -30,7 +30,9 @@
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Mission-5:-Partage-de-fichiers">Mission 5: Partage de fichiers</a>
 <br>
-* <a href="https://github.com/zarrlock/adminReseaux/wiki/Documentations-FAQ">Documentation / FAQ</a>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/Documentations">Documentation</a>
+<br>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/FAQ">FAQ</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Jobs">Jobs</a>
 <br>
