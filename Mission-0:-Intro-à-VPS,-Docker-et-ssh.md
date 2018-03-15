@@ -17,6 +17,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
 <br>Docker est un système de virtualisation par conteneur. Chaque conteneur est indépendant l'un de l'autre, comme un bac à sable ("sandbox") avec ses propres processus, sa propre arborescence, sa propre interface réseau. Ce système est réputé pour être peu gourmand en mémoire, pour avoir de bonnes performances et permettre une élasticité (seuls les services nécessaire tournent).
+<br><img src="https://www.docker.com/sites/default/files/Container%402x.png" alt="Docker Conteneur"> 
 <br><blockquote>Lien vers le site officiel de: <a href="https://www.docker.com">Docker</a></blockquote>
 <br><blockquote>Remarque: Durant cette mission 0, nous utilisions la version "<a href="https://docs.docker.com/install/#platform-support-matrix">Docker Community Edition</a>" (disponible sur Mac, Linux et Windows) et "<a href="https://labs.play-with-docker.com">Play with Docker</a>" pour s'entraîner.</blockquote>
 <br>
