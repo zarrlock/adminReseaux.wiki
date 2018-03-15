@@ -19,5 +19,5 @@ Gouvernement belge => E-commerce (pour les particuliers et les professionnels):
 Gouvernement belge => code du droit économique:
 [http://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel](http://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel)
 
-<br><img src="https://www.docker.com/sites/default/files/mono-horizontal.png" alt="Logo de Docker">
-<a href="https://www.docker.com/brand-guidelines">Règlements à propos de l'usage du logo Docker</a>
+<br><blockquote><img src="https://www.docker.com/sites/default/files/mono-horizontal.png" alt="Logo de Docker">
+<br>Règlements à propos de l'usage du logo: <a href="https://www.docker.com/brand-guidelines">Docker</a></blockquote>
