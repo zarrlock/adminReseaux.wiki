@@ -52,7 +52,7 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br><img src="https://www.docker.com/sites/default/files/Whale%20Logo332_5.png" alt="Play with Docker logo" height="140">
 - Lien vers: <a href="https://labs.play-with-docker.com">Play with Docker</a>
 <br>
-<br>- En raison de la présence d'Ubuntu Server 14.04 ou 16.04 (64bits) sur le vps, ceci peut-être utile... | Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a>
+<br>- En raison de la présence d'Ubuntu Server 14.04 ou 16.04 (64bits) sur le vps, ceci peut-être utile... | Lien vers la documentation française d': <a href="https://help.ubuntu.com/lts/serverguide/index.html">Ubuntu Server</a>
 <br>
 <br>Maintenance:
 <br><img src="https://www.ovh.com/fr/news/logos/normal/logo-ovh-72DPI.png" alt="ovh logo" height="100">
