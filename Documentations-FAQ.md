@@ -47,7 +47,7 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>
 <br>
 * ## Liens utiles:
-Lien vers leur site officiel de la documentations sur : <a href="https://docs.docker.com/">docker</a></blockquote>
+<br><blockquote>- Lien vers leur site officiel de la documentation sur : <a href="https://docs.docker.com/">docker</a></blockquote>
 
 
 
