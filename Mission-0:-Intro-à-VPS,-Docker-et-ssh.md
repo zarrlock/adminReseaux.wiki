@@ -14,7 +14,7 @@ on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un 
 Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blockquote>
 <br><blockquote>Remarque: Sur ces VPS, un conteneur docker tourne dans lequel est installé, par défaut, une distribution Ubuntu Server 14.04 ou 16.04 (64bits) | Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 <br>
-<br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)">
+<br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)" height="43">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
 <br>Docker est un système de virtualisation par conteneur. Chaque conteneur est indépendant l'un de l'autre, comme un bac à sable ("sandbox") avec ses propres processus, sa propre arborescence, sa propre interface réseau. Ce système est réputé pour être peu gourmand en mémoire, pour avoir de bonnes performances et permettre une élasticité (seuls les services nécessaire tournent).
 <br><img src="https://www.docker.com/sites/default/files/Container%402x.png" alt="Docker Conteneur" height="208"> 
