@@ -12,7 +12,7 @@ on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un 
 <br>
 <br><blockquote>Pour ce projet, l'école nous a fournis des VPS de chez OVH. |
 Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blockquote>
-<br><blockquote>Remarque: Sur ces VPS, un conteneur docker tourne dans lequel est installé, par défaut, une distribution Ubuntu Server 14.04 ou 16.04 (64bits) | Lien vers de la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
+<br><blockquote>Remarque: Sur ces VPS, un conteneur docker tourne dans lequel est installé, par défaut, une distribution Ubuntu Server 14.04 ou 16.04 (64bits) | Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 <br>
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
