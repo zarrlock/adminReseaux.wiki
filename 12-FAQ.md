@@ -1,8 +1,7 @@
 * ## FAQ - Question fréqemment posées:
 <br> d'un point de vue technique, configurations et réglages, définitions:
 <br>
-<br><blockquote>
-- Guide d'utilisation rapide
+<br><blockquote>- Guide d'utilisation rapide
 <br>- Guide d'utilisation avancé
 <br>
 <br>- Qu'est-ce qu'un VPS?
