@@ -16,7 +16,7 @@
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU">Mentions légales</a>
 <br>
-* <a href="#cgu">CGU</a>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU#cgu">CGU</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/Mission-0:-Intro-%C3%A0-VPS,-Docker-et-ssh">Mission 0: Intro à VPS, Docker et ssh</a>
 <br>
