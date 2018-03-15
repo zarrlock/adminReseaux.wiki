@@ -45,6 +45,8 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>Sous Ubuntu 17.10, lorsqu'on est dans une phase de développement et de tests, petit tuto anglais pour désactiver le verrouillage automatique de la session apres x temps d'inactivité => [How to Disable Ubuntu 17.10 Lock Screen](https://websiteforstudents.com/disable-ubuntu-17-10-lock-screen/) | Donc, aller sur "Confidentialité" puis "Verrouillage de l'écran".
 <br>Rmq: Ne pas oubliez de le réactiver quand on a fini les tests pour des questions de sécurité.
 <br>
+<br>
+* ## Liens utiles:
 
 
 
