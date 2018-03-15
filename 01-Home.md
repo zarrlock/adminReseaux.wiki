@@ -41,7 +41,6 @@
 <br>Situation actuelle:
 <br>
 <br>
-<br><blockquote>Lucas, 5 ans, trouve que "..."</blockquote>
 <br>
 <br>Schéma logique
 <br>
