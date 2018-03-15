@@ -10,7 +10,7 @@ Cette mission 0 sert à se familiariser avec des environnements réseaux (tels q
 on arrive sur cette vidéo (datant de 2014) qui explique les possibilités d'un VPS:
 <a target="_blank" href="https://www.youtube.com/watch?v=3sZOPZaW55k">Tout savoir sur les VPS OVH en moins de 4 minutes</a>
 <br>
-<br><blockquote>Pour ce projet, l'école nous a fournis des VPS de chez OVH. |
+<br><blockquote>Pour ce projet, l'école nous a fourni des VPS de chez OVH. |
 Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blockquote>
 <br><blockquote>Remarque: Sur ces VPS, un conteneur docker tourne dans lequel est installé, par défaut, une distribution Ubuntu Server 14.04 ou 16.04 (64bits) | Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 <br>
