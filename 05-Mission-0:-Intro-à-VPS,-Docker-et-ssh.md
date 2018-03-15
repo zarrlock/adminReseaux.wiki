@@ -1,4 +1,4 @@
-Cette mission 0 sert à se familiariser avec des environnements réseaux (tels que les VPS), à comprendre les bases du fonctionnement de l'outil Docker et à mieux mettre en place une sécurité ssh.
+Cette mission 0 sert à se familiariser avec des environnements réseaux (tels que les VPS), à comprendre les bases du fonctionnement de l'outil Docker et à mettre en place une sécurité ssh.
 
 
 <br>
