@@ -17,8 +17,14 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>| Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 <br>
 <br><blockquote>
-<br>Pour des questions de sécurité, le premier réflexe à avoir sur son docker est de vérifier la version d'Ubuntu en tapant:    
-En effet, régulièrement des failles peuvent apparaître dont la toute récente faille Spectre et Meltdown qui touche la couche hardware des serveurs et ordinateurs | Lien vers la documentation française d': <a href="https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown">Ubuntu Security</a></blockquote>
+<br>Pour des questions de sécurité, le premier réflexe à avoir sur son docker est de vérifier la version d'Ubuntu en tapant:
+<br><code>cat /etc/issue</code> 
+<br>Ensuite pour connaître la version de son kernel Linux, taper: 
+<br><code>cat /proc/version</code> 
+<br>Finalement, réaliser les mise à jour Ubuntu, en faisant les commandes:
+<br><code>sudo apt-get update</code>
+<br><code>sudo apt-get upgrade</code>
+<br>En effet, régulièrement des failles importantes peuvent apparaître, comme par exemple, la toute récente faille Spectre et Meltdown qui touche la couche hardware des serveurs et ordinateurs | Lien vers la documentation française d': <a href="https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/SpectreAndMeltdown">Ubuntu Security</a></blockquote>
 <br>
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png" alt="Logo de Docker (source Wikipedia)" height="85">
 <br><a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Qu'est ce que Docker?</a>*
