@@ -49,7 +49,7 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>
 * ## Liens utiles:
 <br><blockquote>- Lien vers le site officiel de la documentation sur : <a href="https://docs.docker.com/">docker</a>
-<br><img src="https://www.docker.com/sites/default/files/Whale%20Logo332_5.png" alt="Play with Docker logo" height="140">
+<br><img src="https://www.docker.com/sites/default/files/Whale%20Logo332_5.png" alt="Play with Docker logo" height="110">
 Lien vers: <a href="https://labs.play-with-docker.com">Play with Docker</a>
 <br>
 <br><img src="https://assets.ubuntu.com/v1/29985a98-ubuntu-logo32.png" alt="logo Circle of Friends Ubuntu" height="90">
