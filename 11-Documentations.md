@@ -56,5 +56,6 @@ Les commandes et astuces <strong>Linux</strong> utiles:
 <br>
 <br>Maintenance:
 <br><img src="https://www.ovh.com/fr/news/logos/normal/logo-ovh-72DPI.png" alt="ovh logo" height="100">
--Lien pour être au courant des travaux sur les VPS: <a href="http://travaux.ovh.net/">OVH</a></blockquote>
+<br>
+- Lien pour être au courant des travaux sur les VPS: <a href="http://travaux.ovh.net/">OVH</a></blockquote>
 
