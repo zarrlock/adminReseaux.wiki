@@ -22,6 +22,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><blockquote>Remarque: Durant cette mission 0, nous utilisions la version "<a href="https://docs.docker.com/install/#platform-support-matrix">Docker Community Edition</a>" (disponible sur Mac, Linux et Windows) et "<a href="https://labs.play-with-docker.com">Play with Docker</a>" pour s'entraîner.</blockquote>
 <br>
 <br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>*
+<br>Le ssh est un protocole de communication sécurisé nécessitant un échange de clés (privées et publiques) de chiffrement en début d'une connexion. Ensuite, les segments TCP sont authentifiés et chiffrés.
 <br>
 <br><blockquote>*En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous redirigeons vers le site de wikipédia. | <a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">VPS</a> | <a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Docker</a> | <a href="https://fr.wikipedia.org/wiki/Secure_Shell">ssh</a></blockquote>
 
