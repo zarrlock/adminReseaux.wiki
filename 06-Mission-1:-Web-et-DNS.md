@@ -17,9 +17,9 @@ Objectifs à atteindre:
 <br>* Le schéma physique reprend l’adressage IP réel (externe et interne à Docker)
 <br>
 <br>Mission 1: 03) VPS
-<br>* 1.1.1) Tous les VPS ont l’authentiﬁcation par clé sur un utilisateur non privilégié
-<br>* 1.1.2) Tous les VPS ont un accès par clé pour vvandens
-<br>* 1.1.3) Tous les VPS refusent l’accès SSH en root
+<br>code> [V] </code>* 1.1.1) Tous les VPS ont l’authentiﬁcation par clé sur un utilisateur non privilégié
+<br>code> [V] </code>* 1.1.2) Tous les VPS ont un accès par clé pour vvandens
+<br>code> [V] </code>* 1.1.3) Tous les VPS refusent l’accès SSH en root
 <br>* 1.1.4) Fail2Ban est installé
 <br>* 1.1.5) Seuls les ports correspondant aux services demandés sont ouverts (nmap)
 <br>* 1.1.6) Un ﬁrewall est mis en place et est correctement sécurisé
@@ -49,31 +49,28 @@ Objectifs à atteindre:
 <br>* 1.5.6) Demo du  déploiement de la solution adoptée
 <br>* 1.5.7) Reflexion sur le monitoring des services déployés (procédure éventuellement automatisée)
 <br>
-<br>Le groupe a un GitHub => Done
+<br>code> [V] </code>Le groupe a un GitHub => Done
 <br>
 <br>Mission 1: 08) Github => Wiki (avec procédure d'installations + doc + liens + tutos ... + rapport client et tech)
-<br>- Le wiki est bien structuré
+<br>code> [V] </code>- Le wiki est bien structuré
 <br>- Le wiki reprend les schémas réseaux et les rapports remis
 <br>- Le wiki a une section pour chaque service
-<br>- Pour chaque service, une page explique comment l’installer
-<br>- Pour chaque service, une page explique comment le conﬁgurer
-<br>- Pour chaque service, une page explique comment le maintenir
-(ajout d’utilisateur, etc.)
-<br>- Pour chaque service, une page explique comment s’assurer qu’il fonctionne (procédure de validation voire de monitoring) (repris du rapport technique)
+<br>- Pour chaque service, une page explique comment l’installer, le configurer, le maintenir(ajout d’utilisateur, ...)
+<br>- Pour chaque service, une page explique comment s’assurer qu’il fonctionne (procédure de validation et/ou de monitoring) (repris du rapport technique)
 <br>- Pour chaque service, une page indique où trouver de l’information de troubleshooting en cas de problème (logs, etc.)
 <br>
 <br>
 <br>Mission 1: 09) Github => mettre les fichiers de config de deploiement | Dockerfile
-<br>Fichiers de config neécessaire pour le déploiement du réseau sur un ou plusieurs VPS + commentaires (Dockerfile et fichiers de configs spécifiques aux services)
+<br>Fichiers de config nécessaire pour le déploiement du réseau sur un ou plusieurs VPS + commentaires (Dockerfile et fichiers de configs spécifiques aux services)
 <br>- Le groupe a mis les conﬁgs de chaque service sur le compte GitHub
 <br>- Les conﬁgs sont claires et commentées
 <br>- Un commit sur un dockerﬁle résulte en un nouveau build de l’image correspondante sur le Docker Hub
 <br>- Les étudiants utilisent des Dockerﬁle pour générer les images de leurs containers
 <br>- Une modiﬁcation de la conﬁguration donne lieu à un nouveau build d’image
-<br>- Les données sont accessibles facilement dans les containers (volumes), par ex. pour le contenu des sites web
+<br>- Les données sont accessibles facilement dans les containers (volumes), | Par ex: le contenu des sites web.
 <br>- Les étudiants ont une utilisation avancée de Docker (ex : Docker Swarm, Kubernetes, …)
 <br>
-<br>Mission 1: 10) Github => backup | nos images sur DockerHub
+<br>Mission 1: 10) Github => backup | Les images sont sur DockerHub
 <br>Les conﬁgs sont claires et commentées
 <br>Un commit sur un dockerﬁle résulte en un nouveau build de l’image correspondante sur le Docker Hub
 <br>
