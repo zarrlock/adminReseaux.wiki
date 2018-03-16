@@ -17,9 +17,9 @@ Objectifs à atteindre:
 <br>* Le schéma physique reprend l’adressage IP réel (externe et interne à Docker)
 <br>
 <br>Mission 1: 03) VPS
-<br>code> [V] </code>* 1.1.1) Tous les VPS ont l’authentiﬁcation par clé sur un utilisateur non privilégié
-<br>code> [V] </code>* 1.1.2) Tous les VPS ont un accès par clé pour vvandens
-<br>code> [V] </code>* 1.1.3) Tous les VPS refusent l’accès SSH en root
+<br><code> [V] </code>* 1.1.1) Tous les VPS ont l’authentiﬁcation par clé sur un utilisateur non privilégié
+<br><code> [V] </code>* 1.1.2) Tous les VPS ont un accès par clé pour vvandens
+<br><code> [V] </code>* 1.1.3) Tous les VPS refusent l’accès SSH en root
 <br>* 1.1.4) Fail2Ban est installé
 <br>* 1.1.5) Seuls les ports correspondant aux services demandés sont ouverts (nmap)
 <br>* 1.1.6) Un ﬁrewall est mis en place et est correctement sécurisé
@@ -49,10 +49,10 @@ Objectifs à atteindre:
 <br>* 1.5.6) Demo du  déploiement de la solution adoptée
 <br>* 1.5.7) Reflexion sur le monitoring des services déployés (procédure éventuellement automatisée)
 <br>
-<br>code> [V] </code>Le groupe a un GitHub => Done
+<br><code> [V] </code>Le groupe a un GitHub => Done
 <br>
 <br>Mission 1: 08) Github => Wiki (avec procédure d'installations + doc + liens + tutos ... + rapport client et tech)
-<br>code> [V] </code>- Le wiki est bien structuré
+<br><code> [V] </code>- Le wiki est bien structuré
 <br>- Le wiki reprend les schémas réseaux et les rapports remis
 <br>- Le wiki a une section pour chaque service
 <br>- Pour chaque service, une page explique comment l’installer, le configurer, le maintenir(ajout d’utilisateur, ...)
