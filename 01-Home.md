@@ -8,7 +8,7 @@
 <br>
 <br><h2>Sommaire:</h2>
 <br>
-* <a href="https://github.com/zarrlock/adminReseaux/wiki/Home">Accueil</a>
+* <a href="https://github.com/zarrlock/adminReseaux/wiki/01-Home">Accueil</a>
 <br>
 * <a href="https://github.com/zarrlock/adminReseaux/wiki/02-Remerciements">Remerciements</a>
 <br>
