@@ -36,5 +36,15 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>*
 <br>Le ssh est un protocole de communication sécurisé nécessitant un échange de clés (privées et publiques) de chiffrement en début d'une connexion. Ensuite, les segments TCP sont authentifiés et chiffrés.
 <br>
+<br>Pour créer sa paire de clés RSA:
+<br><code>ssh-keygen -t rsa -b 4096 -f ./id_rsa</code> -b = bits | 4096 = le niveau de chiffrement | [ -f output_keyfile ]
+<br>Le terminal demandera une passphrase, ensuite il va généré une clé "key fingerprint" et une clé aléatoire sous forme d'image ascii.
+<br>L'étape d'après est de copier sa clé publique sur le server à atteindre dans le repertoire suivant: <code>.ssh/authorized_keys</code>
+<br>Remarque: Ce répertoire est caché.
+<br>La clé publique peut-être copier/coller manuellement (Attention, dans certains cas, le copier/coller rencontre des conflits au niveau du respect des standards de police de characteres, tels qu'utf-8, ascii,...).
+<br>Pour ne pas avoir de soucis, il vaut mieux passer par le terminal: 
+<br><code>ssh-copy-id [userkey]_rsa user@remote-server-ip</code> 
+<br>[userkey]_rsa = sa clé publique que l'on veut mettre sur un server distant | @remote-server-ip = l'adresse ip du server distant
+<br>
 <br><blockquote>*En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous redirigeons vers le site de wikipédia. | <a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">VPS</a> | <a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Docker</a> | <a href="https://fr.wikipedia.org/wiki/Secure_Shell">ssh</a></blockquote>
 
