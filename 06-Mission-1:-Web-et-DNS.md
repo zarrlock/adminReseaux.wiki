@@ -7,4 +7,16 @@
 <br>Graphique représentant la répartition des langages de programmations utilisés sur les serveurs Web le 28 avril 2016.
 <br>*<code>Source <a href="https://fr.wikipedia.org/wiki/Site_web">wikipedia</a></code>
 <br>
+<br>1. Pour la création d'une image web
+<br>Voir web/Dockerfile
+<br><code>docker build -t user/web:latest .</code>
+<br>2. Pour démarrer une image web
+<br>Voir web/run.sh 
+<br><code>Remarque: Attention à l'écrasement des données de volumes dans le container.</code>
+<br><code>docker cp web:/etc/apache2 ./etc</code>
+<br><code>docker cp web/etc/ssl ./ssl</code>
+<br>
+<br>
+<br>
+<br>
 <br>
