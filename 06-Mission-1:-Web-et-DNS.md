@@ -42,3 +42,5 @@
 <br><code>docker exec web a2ensite intranet</code>
 <br><code>docker exec web a2ensite service apache2 reload</code>
 <br>Modification du fichier <code>etc/ports/conf</code> avec <code>listen 80</code> qui devient <code>listen 8080</code>
+<br>
+<br>*<code>Source <a href="https://fr.wikipedia.org/wiki/Site_web">wikipedia</a></code>
