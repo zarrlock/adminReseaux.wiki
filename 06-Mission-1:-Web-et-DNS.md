@@ -28,14 +28,14 @@
 <br>Créer un A record en www.user.ephec-ti.be vers xxx.xx.xxx.xxx (adresse ip)
 <br>Créer 2 CNAME de b2b & intranet vers www
 <br>Appliquer la configuration
-<br>En option: Modifier le fichier <code>/etc/hosts<code> en attendant le glue record
+<br>En option: Modifier le fichier <code>/etc/hosts</code> en attendant le glue record
 <br>
 <br>
 <br>Mettre à jour le server Apache
 <br>Voir le fichier: <code>web/run.sh </code>
 <br>Détruire image
 <br>Supprimer port mapping (sera dans le reverse proxy nginx qui servira de cache pour les éléments les plus souvent requis)
-<br>Créer 3 virtual hosts dans <code>etc/sites-availables<code>
+<br>Créer 3 virtual hosts dans <code>etc/sites-availables</code>
 <br><code>docker exec web a2ensite www</code>
 <br><code>docker exec web a2ensite b2b</code>
 <br><code>docker exec web a2ensite intranet</code>
