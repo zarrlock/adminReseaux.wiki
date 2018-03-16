@@ -23,7 +23,66 @@
 <br>
 <br>
 <br>Pour ce projet, nous utilisons Bind (Berkley Internet Naming Daemon)comme server DNS (fourni avec Ubuntu).
-<br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...)
+<br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...).
+1) sudo docker pull sameersbn/bind 
+
+2)   docker run --name bind -d --restart=always --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp -v /home/shantou/bind/:/data sameersbn/bind:latest
+| port 10000 pour pouvoir le gerer via une interface Web
+
+
+3) sudo docker -ti bind bash  |  pour entrer  dans le docker bind
+
+4) se deplacer dans etc/bind pour modifier 3 fichiers
+
+
+5) installer nano (si pas present)
+
+6)
+modifier en:
+
+zone "wt6.ephec-ti.be"{ 
+ type master; 
+ file "/etc/bind/zones/db.wt6.ephec-ti.be"; 
+}; 
+
+
+| db = une convention
+=> changer le 5 par groupe 6
+
+
+7) apres modifier les options named.conf.options
+
+modifier forwarders (retirer les lignes de commentaires) et mettre  8.8.8.8  pour utiliser google comme forwarders
+
+8) creer un repertoires zones => mkdir zones
+
+
+9)  creer  un fichier "db.wt6.ephec-ti.be" qui va s appeller:
+
+ ;
+ ; BIND reverse data file for broadcast zone  et qui contient 
+ ;
+ $TTL	604800
+ @  	IN	SOA	localhost. root.localhost. (
+		      1		; Serial
+		 604800		; Refresh
+		  86400		; Retry
+		2419200		; Expire
+		 604800 )	; Negative Cache TTL
+ ;
+ @  	IN	NS	localhost.
+
+
+10) sortir du container => exit
+
+11) si besoin: relancer le container bind  => /etc/init.d/bind9 reload
+
+12) docker ps -a  | pour voir des status sur les dockers qui tournent
+
+13)  dig -t ephec-ti.be  => permet de voir les nameserver
+
+
+
 <br>1. Pour démarrer une image DNS:
 <br>Voir le fichier:  <code>bind/run.sh</code>
 <br>Accéder à https://remote-server-ip:10000/ , onglet serveur BIND
