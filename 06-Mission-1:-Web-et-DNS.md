@@ -20,6 +20,8 @@
 <br>
 <br><a href="https://fr.wikipedia.org/wiki/Domain_Name_System">Qu'est-ce qu'une infrastrucure DNS?</a>*
 <br>Une infrastructure DNS établit la correspondance entre les adresses IP et les noms de domaines pleinement qualifiés (FQDN : Fully Qualified Domain Name). Grâce à ça, plus besoin de devoir se rappeller des adresses IP. Les machines sur lesquels s'exécutent le service DNS sont appellés serveurs de nom.
+<br>
+<br>
 <br>Pour ce projet, nous utilisons Bind (Berkley Internet Naming Daemon)comme server DNS (fourni avec Ubuntu).
 <br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...)
 <br>1. Pour démarrer une image DNS:
