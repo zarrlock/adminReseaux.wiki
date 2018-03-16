@@ -7,7 +7,7 @@
 <br>Graphique représentant la répartition des langages de programmations utilisés sur les serveurs Web le 28 avril 2016.
 <br>*<code>Source <a href="https://fr.wikipedia.org/wiki/Site_web">wikipedia</a></code>
 <br>
-<br>Dans le cadre de ce projet, notre choix s'est porté sur Apache en tant que server Web car il est très utilisé dans le monde des servers pour sa robustesse et sa large communauté derrière.
+<br>Dans le cadre de ce projet, notre choix s'est porté sur Apache en tant que server Web car il est très utilisé dans le monde des servers pour sa robustesse/fiabilité, sa large communauté (FAQ, aides, tutoriels ...), son côté open source, ses possibilités de nombreuses fonctionnalités multi-plateformes (windows, Unix, Mac OS,...), pour son usage comme contenu sécurisé (en SSL, TLS), ses modules d'authentifications (mod_access, mod_auth, mod_digest), sa compatibilité avec plusieurs langages de programmations répandus (Python,Perl,Php,Tcl,...)
 <br>1. Pour la création d'une image web:
 <br>Voir dans le repertoire: <code>web/Dockerfile</code>
 <br><code>docker build -t user/web:latest .</code>
@@ -19,8 +19,9 @@
 <br>
 <br>
 <br><a href="https://fr.wikipedia.org/wiki/Domain_Name_System">Qu'est-ce qu'une infrastrucure DNS?</a>*
-<br>
-<br>Pour le server DNS, nous utilisons Bind.
+<br>Une infrastructure DNS établit la correspondance entre les adresses IP et les noms de domaines pleinement qualifiés (FQDN : Fully Qualified Domain Name). Grâce à ça, plus besoin de devoir se rappeller des adresses IP. Les machines sur lesquels s'exécutent le service DNS sont appellés serveurs de nom.
+<br>Pour ce projet, nous utilisons Bind (Berkley Internet Naming Daemon)comme server DNS (fourni avec Ubuntu).
+<br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...)
 <br>1. Pour démarrer une image DNS:
 <br>Voir le fichier:  <code>bind/run.sh</code>
 <br>Accéder à https://remote-server-ip:10000/ , onglet serveur BIND
