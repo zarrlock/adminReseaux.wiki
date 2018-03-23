@@ -24,7 +24,7 @@
 <br>
 <br>Pour ce projet, nous utilisons Bind (Berkley Internet Naming Daemon)comme server DNS (fourni avec Ubuntu).
 <br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...).<br>
-1) sudo docker pull sameersbn/bind 
+1. sudo docker pull sameersbn/bind 
 
 2)   docker run --name bind -d --restart=always --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp -v /home/shantou/bind/:/data sameersbn/bind:latest
 | port 10000 pour pouvoir le gerer via une interface Web
