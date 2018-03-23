@@ -49,7 +49,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>[userkey]_rsa = sa clé publique que l'on veut mettre sur un server distant | @remote-server-ip = l'adresse ip du server distant
 <br>
 <br>Une fois que tout est ok et que vous avez testé de vous connecter à votre server distant, il reste une étape à configurer.
-<br>Securisé son accès au server en désactivant l'accès en mode root dans le fichier suivant (sur le server bien-entendu):
+<br>Securiser son accès au server en désactivant l'accès en mode root dans le fichier suivant (sur le server bien-entendu):
 <br><code>/etc/ssh/sshd_config</code>
 <br>Dedans, avec un éditeur de texte, comme par exemple Vi,Vim, aller à la ligne
 <br><code>PermitRootLogin yes</code>
