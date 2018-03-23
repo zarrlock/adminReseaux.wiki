@@ -63,6 +63,9 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><code>sudo start ssh</code> 
 <br><code>sudo restart ssh</code>
 <br><code>sudo status ssh</code>
+<br>Sous ubuntu:
+<br><code>service ssh restart</code>
+<br><code>sudo service ssh status</code>
 </blockquote>
 <br>
 <br><blockquote>*En complément du cours d'"Administration système et réseaux II" de Mme Virginie Van Den Schrieck, nous vous redirigeons vers le site de wikipédia. | <a href="https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel">VPS</a> | <a href="https://fr.wikipedia.org/wiki/Docker_(logiciel)">Docker</a> | <a href="https://fr.wikipedia.org/wiki/Secure_Shell">ssh</a></blockquote>
