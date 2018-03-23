@@ -37,27 +37,9 @@
 
 5) installer nano (si pas present)
 
-6)
-modifier en:
+6) creer un repertoires zones => mkdir zones
 
-zone "wt6.ephec-ti.be"{ 
- type master; 
- file "/etc/bind/zones/db.wt6.ephec-ti.be"; 
-}; 
-
-
-| db = une convention
-=> changer le 5 par groupe 6
-
-
-7) apres modifier les options named.conf.options
-
-modifier forwarders (retirer les lignes de commentaires) et mettre  8.8.8.8  pour utiliser google comme forwarders
-
-8) creer un repertoires zones => mkdir zones
-
-
-9)  creer  un fichier "db.wt6.ephec-ti.be" qui va s appeller:
+7) creer  un fichier "db.wt6.ephec-ti.be" qui va s appeller:
 
  ;
  ; BIND reverse data file for broadcast zone  et qui contient 
@@ -72,8 +54,20 @@ modifier forwarders (retirer les lignes de commentaires) et mettre  8.8.8.8  pou
  ;
  @  	IN	NS	localhost.
 
+8) modifier en:
 
-10) sortir du container => exit
+zone "wt6.ephec-ti.be"{ 
+ type master; 
+ file "/etc/bind/zones/db.wt6.ephec-ti.be"; 
+}; 
+
+
+| db = une convention
+
+
+9) apres modifier les options named.conf.options
+
+modifier forwarders (retirer les lignes de commentaires) et mettre  8.8.8.8  pour utiliser google comme forwarders
 
 11) si besoin: relancer le container bind  => /etc/init.d/bind9 reload
 
