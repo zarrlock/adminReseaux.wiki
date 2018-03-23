@@ -56,6 +56,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>et la modifier en <code>PermitRootLogin no</code>
 <br>Sauver et quitter le fichier sshd_config.
 <br>Redémarrer le service ssh pour qu'il prenne en compte, les nouveaux réglages:
+<br>Sous ubuntu: <code>service ssh restart</code>
 <br><code>sudo restart ssh</code>
 <br><blockquote>Résumé: pour stopper/démarrer/redémarrer/ou connaître le status de la commande ssh
 <br><blockquote><br><code>sudo stop ssh</code>
