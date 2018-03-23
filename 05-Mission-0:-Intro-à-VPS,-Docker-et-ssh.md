@@ -64,7 +64,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><code>sudo restart ssh</code>
 <br><code>sudo status ssh</code>
 <br>Sous ubuntu:
-<br><code>service ssh restart</code>
+<br><code>sudo service ssh restart</code>
 <br><code>sudo service ssh status</code>
 </blockquote>
 <br>
