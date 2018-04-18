@@ -3,7 +3,7 @@
 <li>02 Préface
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.1-Remerciements">02.1 Remerciements</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.2-A-Propos">02.2 A Propos</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU">02.3 Mentions légales et CGU</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.3-Mentions-l%C3%A9gales-et-CGU">02.3 Mentions légales et CGU</a>
 </li>
 <li>03 Missions
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/05-Mission-0:-Intro-%C3%A0-VPS,-Docker-et-ssh">03.1 Mission 0: VPS-Docker-ssh</a>
