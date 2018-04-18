@@ -1,3 +1,3 @@
-[Accueil](https://github.com/zarrlock/adminReseaux/wiki/01-Home) | [A Propos](https://github.com/zarrlock/adminReseaux/wiki/03-A-Propos) | [Mentions légales](https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU) | [CGU](https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU) | Newsletter | Contacts 
+[Accueil](https://github.com/zarrlock/adminReseaux/wiki/01-Accueil) | [Mentions légales](https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU) | [CGU](https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU) | Newsletter | Contacts | [A Propos](https://github.com/zarrlock/adminReseaux/wiki/03-A-Propos)
 <br> © Ephec 2017 - 2018 | Administration système et réseaux II (2e) | Groupe 6 (S.Francois, X.De Beck)
 <br>Projet de déploiement d'une infrastructure réseau d'une entreprise fictive <strong>"Woody Toys (WT)"</strong>  |  <em>Wiki v1.3</em>
