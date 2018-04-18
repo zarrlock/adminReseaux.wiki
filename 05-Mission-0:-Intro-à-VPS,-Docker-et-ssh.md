@@ -35,7 +35,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br><a href="https://fr.wikipedia.org/wiki/Secure_Shell">Qu'est-ce que le ssh?</a>*
 <br>Le ssh est un protocole de communication sécurisé nécessitant un échange de clés (privées et publiques) de chiffrement en début d'une connexion. Ensuite, les segments TCP sont authentifiés et chiffrés.
 <br>
-<br><blockquote>Pour créer sa paire de clés RSA:
+<br><blockquote>Pour créer sa paire de clés RSA, on tape:
 <br><code>ssh-keygen -t rsa -b 4096 -f ./id_rsa</code>
 <br>-b = bits | 4096 = le niveau de chiffrement | [ -f output_keyfile ]
 <br>Le terminal demandera une passphrase, ensuite il va générer une clé "key fingerprint" et une clé aléatoire sous forme d'image ascii.
