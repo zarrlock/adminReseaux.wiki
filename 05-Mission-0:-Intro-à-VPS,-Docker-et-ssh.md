@@ -42,8 +42,10 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>
 <br>L'étape d'après est de copier sa clé publique sur le server à atteindre dans le répertoire suivant: <code>.ssh/authorized_keys</code>
 <br>Remarque: Ce répertoire est caché.
+<br>
 <br>La clé publique peut être copiée/collée manuellement (Attention, dans certains cas, le copier/coller rencontre des conflits au niveau du respect des standards de police de charactères, tels qu'utf-8, ascii, ...).
-<br>Pour ne pas avoir de soucis, il vaut mieux passer par le terminal: 
+<br>
+<br>Pour ne pas avoir de soucis, il vaut mieux passer par le terminal et écrire ceci: 
 <br><code>ssh-copy-id [userkey]_rsa user@remote-server-ip</code> 
 <br>[userkey]_rsa = sa clé publique que l'on veut mettre sur un server distant | @remote-server-ip = l'adresse ip du server distant
 <br>
