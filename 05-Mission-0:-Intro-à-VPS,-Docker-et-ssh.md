@@ -15,9 +15,11 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>
 <br><blockquote>
 <br>Pour des questions de sécurité, une première manipulation à réaliser sur son docker est de vérifier la version d'Ubuntu en tapant:
-<br><code>cat /etc/issue</code> 
+<br><code>cat /etc/issue</code>
+<br> 
 <br>Ensuite pour connaître la version de son kernel Linux, taper: 
-<br><code>cat /proc/version</code> 
+<br><code>cat /proc/version</code>
+<br> 
 <br>Finalement, réaliser les mise à jour Ubuntu, en faisant les commandes:
 <br><code>sudo apt-get update</code>
 <br><code>sudo apt-get upgrade</code>
