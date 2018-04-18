@@ -1,5 +1,5 @@
 Ce projet a été concrétisé avec le soutien de plusieurs personnes. 
-<br>Leurs conseils, leurs disponibilités, leur suggestion ont été les bienvenues. 
+<br>Leurs conseils, leurs disponibilités, leurs suggestions ont été les bienvenues. 
 
 
 Merci à:
