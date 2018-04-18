@@ -17,6 +17,6 @@
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.1-Documentations">04.1 Documentations</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-FAQ">04.2 FAQ</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Bonus">04.3 Bonus</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/14-Mission-1---objectifs-%C3%A0-atteindre">04.4 Objectifs</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.4-Mission-1---objectifs-%C3%A0-atteindre">04.4 Objectifs</a>
 </li>
 
