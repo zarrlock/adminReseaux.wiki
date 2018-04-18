@@ -24,12 +24,11 @@
 <br>Une infrastructure DNS établit la correspondance entre les adresses IP et les noms de domaines pleinement qualifiés (FQDN : Fully Qualified Domain Name). Grâce à ça, plus besoin de devoir se rappeller des adresses IP. Les machines sur lesquels s'exécutent le service DNS sont appellés serveurs de nom.
 <br>
 <br>
-<br>Pour ce projet, nous utilisons Bind (Berkley Internet Naming Daemon) comme server DNS (fourni avec Ubuntu).
+<br><blockquote>Pour ce projet, nous utilisons Bind (Berkley Internet Naming Daemon) comme server DNS (fourni avec Ubuntu).
 <br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...).<br>
 <br>Nous avons utilisé une image docker bind fournie sur la plateforme d'échange de liens sur le site de l'Ephec.
-<br>Pour cela, on commence par utiliser la commande suivante:
-<br>
-1) sudo docker pull sameersbn/bind 
+<br>1) Pour cela, on commence par utiliser la commande suivante:
+<br><code>sudo docker pull sameersbn/bind</code>
 
 <br>
 2)   docker run --name bind -d --restart=always --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp -v /home/shantou/bind/:/data sameersbn/bind:latest
@@ -80,7 +79,7 @@ modifier forwarders (retirer les lignes de commentaires) et mettre  8.8.8.8  pou
 12) docker ps -a  | pour voir des status sur les dockers qui tournent
 
 13)  dig -t ephec-ti.be  => permet de voir les nameserver
-
+</blockquote>
 
 
 <br>1. Pour démarrer une image DNS:
