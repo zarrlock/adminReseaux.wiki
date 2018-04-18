@@ -60,6 +60,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>Redémarrer le service ssh pour qu'il prenne en compte, les nouveaux réglages:
 <br>Sous ubuntu: <code>service ssh restart</code>
 <br><code>sudo restart ssh</code>
+<br>
 <br><blockquote>Résumé: pour stopper/démarrer/redémarrer/ou connaître le status de la commande ssh
 <br><blockquote><br><code>sudo stop ssh</code>
 <br><code>sudo start ssh</code> 
