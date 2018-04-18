@@ -78,10 +78,10 @@ zone "wt6.ephec-ti.be"{
 
 <br>10) Modifier forwarders (retirer les lignes de commentaires) et mettre  8.8.8.8 et/ou 8.8.4.4  pour utiliser Google comme forwarders.
 <br>
-<br>11)Si requis, on relance le container "bind"
+<br>11) Si requis, on relance le container "bind"
 <br><code>/etc/init.d/bind9 reload</code>
 
-<br>12)Si l'on veut voir des status sur les dockers qui tournent, on tape:
+<br>12) Si l'on veut voir des status sur les dockers qui tournent, on tape:
 <br><code>docker ps -a</code>
 <br>
 <br>13) La commande pour voir les nameservers NS est:
