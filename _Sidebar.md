@@ -1,11 +1,11 @@
 <ul>
-<li><a href="https://github.com/zarrlock/adminReseaux/wiki/01-Accueil">01 Accueil</a></li>
-<li><a href=>02 Préface</a>
+<li><a href="https://github.com/zarrlock/adminReseaux/wiki/01-Accueil"><strong>01 Accueil</strong></a></li>
+<li><a href=><strong>02 Préface</strong></a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.1-Remerciements">02.1 Remerciements</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.2-A-Propos">02.2 A Propos</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.3-Mentions-l%C3%A9gales-et-CGU">02.3 Mentions légales et CGU</a>
 </li>
-<li>03 Missions
+<li><strong>03 Missions</strong>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.1-Mission-0:-Intro-%C3%A0-VPS,-Docker-et-ssh">03.1 Mission 0: VPS-Docker-ssh</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2 Mission 1: Web et DNS</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.3-Mission-2:-Mail">03.3 Mission 2: Mail</a>
@@ -13,7 +13,7 @@
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.5-Mission-4:-VoIP-(Partie-2)">03.5 Mission 4: VoIP (Partie 2)</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/10-Mission-5:-Partage-de-fichiers">03.6 Mission 5: Partage_fichiers</a>
 </li>
-<li>04 Extras
+<li><strong>04 Extras</strong>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.1-Documentations">04.1 Documentations</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-FAQ">04.2 FAQ</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Bonus">04.3 Bonus</a>
