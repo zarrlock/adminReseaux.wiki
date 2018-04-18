@@ -4,7 +4,7 @@ Dans le cadre d'une activité scolaire, pour le cours d' "Administration systèm
 <br>L'équipe (groupe 6):
 * Francois Shantou
 * Xavier De Beck
-* Christophe Leroy
+<br>
 
 L'enseignante responsable du projet:
 * Mme Virginie Van den Schrieck
