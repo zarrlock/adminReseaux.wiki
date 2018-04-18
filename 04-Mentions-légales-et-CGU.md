@@ -2,7 +2,7 @@
 <br>Règlements à propos de l'usage des images et logo: <a href="https://www.docker.com/brand-guidelines">Docker</a></blockquote>
 
 
-## Règlementation pour les sites d'achat en ligne/d'E-Commerce en Belgique:
+## Règlementation pour les sites d'achats en ligne/d'E-Commerce en Belgique:
 
 * Les informations du produit doivent apparaître sur le site.
 * Le prix
