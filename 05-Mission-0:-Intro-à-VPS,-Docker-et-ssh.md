@@ -40,7 +40,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>-b = bits | 4096 = le niveau de chiffrement | [ -f output_keyfile ]
 <br>Le terminal demandera une passphrase, ensuite il va générer une clé "key fingerprint" et une clé aléatoire sous forme d'image ascii.
 <br>
-<br>L'étape d'après est de copier sa clé publique sur le server à atteindre dans le repertoire suivant: <code>.ssh/authorized_keys</code>
+<br>L'étape d'après est de copier sa clé publique sur le server à atteindre dans le répertoire suivant: <code>.ssh/authorized_keys</code>
 <br>Remarque: Ce répertoire est caché.
 <br>La clé publique peut être copiée/collée manuellement (Attention, dans certains cas, le copier/coller rencontre des conflits au niveau du respect des standards de police de charactères, tels qu'utf-8, ascii, ...).
 <br>Pour ne pas avoir de soucis, il vaut mieux passer par le terminal: 
