@@ -12,6 +12,9 @@
 <br>
 <br>
 <br>
-<br>Schéma logique
+<br><strong>Schéma logique:</strong>
+<br>A venir.
 <br>
-<br>Schéma physique
+<br><strong>Schéma physique:</strong>
+<br>A venir.
+<br>
