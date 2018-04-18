@@ -12,6 +12,7 @@
 <br>1. Pour la création d'une image web:
 <br>Voir dans le repertoire: <code>web/Dockerfile</code>
 <br><code>docker build -t user/web:latest .</code>
+<br>
 <br>2. Pour démarrer une image web:
 <br>Voir le fichier: <code>web/run.sh</code> 
 <br><code>Remarque: Attention à l'écrasement des données de volumes dans le container.</code>
