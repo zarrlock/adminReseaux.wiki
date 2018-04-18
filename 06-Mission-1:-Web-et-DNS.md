@@ -35,7 +35,7 @@
 <br><code>docker run --name bind -d --restart=always --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp -v /home/shantou/bind/:/data sameersbn/bind:latest</code>
 <br>| Rmq: Le port 10000 pour permet une gestion et configuration via une interface Web.
 
-<br>3)Pour entrer dans le docker de bind, on ecrit ceci:
+<br>3) Pour entrer dans le docker de "bind", on écrit ceci:
 <br><code> sudo docker -ti bind bash<code>
 
 <br>4) Puis, on se déplace dans l'arborescence suivante:
