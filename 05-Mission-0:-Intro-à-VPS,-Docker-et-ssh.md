@@ -52,6 +52,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>Une fois que tout est ok et que vous avez testé de vous connecter à votre server distant, il reste une étape à configurer:
 <br>Sécuriser son accès au server en désactivant l'accès en mode root dans le fichier suivant (sur le server bien-entendu):
 <br><code>/etc/ssh/sshd_config</code>
+<br>
 <br>Dedans, avec un éditeur de texte, comme par exemple Vi,Vim, aller à la ligne
 <br><code>PermitRootLogin yes</code>
 <br>et la modifier en <code>PermitRootLogin no</code>
