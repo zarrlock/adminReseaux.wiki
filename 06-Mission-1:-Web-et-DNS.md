@@ -72,8 +72,7 @@ zone "wt6.ephec-ti.be"{
  type master; 
  file "/etc/bind/zones/db.wt6.ephec-ti.be"; 
 }; </code></blockquote>
-<br>
-| Remarque: db = une convention
+<br>Remarque: db = une convention
 <br>
 <br>9) Après, on modifie les options du fichier "named.conf.options"
 
