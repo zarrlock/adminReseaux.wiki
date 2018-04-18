@@ -7,7 +7,8 @@
 <br>Graphique représentant la répartition des langages de programmations utilisés sur les serveurs Web le 28 avril 2016.
 <br>
 <br>
-<br>Dans le cadre de ce projet, notre choix s'est porté sur Apache en tant que server Web car il est très utilisé dans le monde des servers pour sa robustesse/fiabilité, sa large communauté (FAQ, aides, tutoriels ...), son côté Open source, ses possibilités de nombreuses fonctionnalités multi-plateformes (windows, Unix, Mac OS,...), pour son usage comme contenu sécurisé (en SSL, TLS), ses modules d'authentifications (mod_access, mod_auth, mod_digest), sa compatibilité avec plusieurs langages de programmations répandus (Python,Perl,Php,Tcl,...)
+<br>Dans le cadre de ce projet, notre choix s'est porté sur Apache en tant que server Web car il est très utilisé dans le monde des servers pour sa robustesse/fiabilité, sa large communauté (FAQ, aides, tutoriels ...), son côté Open source, ses possibilités de nombreuses fonctionnalités multi-plateformes (windows, Unix, Mac OS,...), pour son usage comme contenu sécurisé (en SSL, TLS), ses modules d'authentifications (mod_access, mod_auth, mod_digest), sa compatibilité avec plusieurs langages de programmations répandus (Python,Perl,Php,Tcl,...).
+<br>
 <br>1. Pour la création d'une image web:
 <br>Voir dans le repertoire: <code>web/Dockerfile</code>
 <br><code>docker build -t user/web:latest .</code>
