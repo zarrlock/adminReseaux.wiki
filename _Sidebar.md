@@ -14,7 +14,7 @@
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/10-Mission-5:-Partage-de-fichiers">03.6 Mission 5: Partage de fichiers</a>
 </li>
 <li>04 Extras
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/11-Documentations">04.1 Documentations</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.1-Documentations">04.1 Documentations</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/12-FAQ">04.2 FAQ</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/13-Bonus">04.3 Bonus</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/14-Mission-1---objectifs-%C3%A0-atteindre">04.4 Objectifs</a>
