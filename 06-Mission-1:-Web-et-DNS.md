@@ -28,6 +28,7 @@
 <br>Ce programme est couramment utilisé sur une plateforme Linux. Il a l'avantage d'être Open Source, stable, supporte les multiprocesseurs, permet la gestion d'IPv6, possède une grosse communauté (aides, tutoriels, manuels, FAQ...).<br>
 <br>Nous avons utilisé une image docker bind fournie sur la plateforme d'échange de liens sur le site de l'Ephec.
 <br>Pour cela, on commence par utiliser la commande suivante:
+<br>
 1) sudo docker pull sameersbn/bind 
 
 <br>
