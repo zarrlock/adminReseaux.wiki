@@ -14,7 +14,7 @@ Lien vers leur site officiel : <a href="https://www.ovh.com/fr/vps">OVH</a></blo
 <br>| Lien vers la documentation française d': <a href="https://doc.ubuntu-fr.org/virtualisation">Ubuntu virtualisation</a></blockquote>
 <br>
 <br><blockquote>
-<br>Pour des questions de sécurité, le premier réflexe à avoir sur son docker est de vérifier la version d'Ubuntu en tapant:
+<br>Pour des questions de sécurité, une première manipulation à réaliser sur son docker est de vérifier la version d'Ubuntu en tapant:
 <br><code>cat /etc/issue</code> 
 <br>Ensuite pour connaître la version de son kernel Linux, taper: 
 <br><code>cat /proc/version</code> 
