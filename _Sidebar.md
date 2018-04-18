@@ -1,7 +1,7 @@
 <ul>
 <li><a href="https://github.com/zarrlock/adminReseaux/wiki/01-Accueil">01 Accueil</a></li>
 <li>02 Préface
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/02-Remerciements">02.1 Remerciements</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.1-Remerciements">02.1 Remerciements</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03-A-Propos">02.2 A Propos</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04-Mentions-l%C3%A9gales-et-CGU">02.3 Mentions légales et CGU</a>
 </li>
