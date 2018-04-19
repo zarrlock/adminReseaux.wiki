@@ -26,8 +26,9 @@
 </ul></blockquote>
 <br>
 <br><strong>Schéma réseau logique:</strong>
+<br>Le schéma logique représente le réseau "réel" de l'entreprise.
 <br>A venir.
 <br>
 <br><strong>Schéma réseau physique:</strong>
-<br>Ce schéma physique représente l'implémentation du réseau déployé avec les outils fournis par l'école, c-à-d sur les VPS OVH et dans des conteneurs Docker.
+<br>Ce schéma physique représente l'implémentation du réseau "virtuel" déployé via des conteneurs Docker dans les VPS (fournis par l'école).
 <br>A venir.
