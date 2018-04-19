@@ -8,7 +8,10 @@
 <li><a href=><strong>03 Missions</strong></a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.1-Mission-0:-Intro-%C3%A0-VPS,-Docker-et-ssh">03.1 Mission 0: VPS-Docker-ssh</a>
 <br><br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2 Mission 1: Web et DNS</a>
-<li><a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2.1 Miss.1 - Rapport client</a></li>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2.1 Miss.1 - Rapport client</a>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2.2 Miss.1 - Rapport tech</a>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2.3 Miss.1 - Config Web</a>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-Mission-1:-Web-et-DNS">03.2.4 Miss.1 - Config DNS</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.3-Mission-2:-Mail">03.3 Mission 2: Mail</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.4-Mission-3:-VoIP-(Partie-1)">03.4 Mission 3: VoIP (Partie 1)</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.5-Mission-4:-VoIP-(Partie-2)">03.5 Mission 4: VoIP (Partie 2)</a>
