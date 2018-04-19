@@ -12,7 +12,7 @@
 <br>L'implantation est équipée d'internet et dispose d'un ERP Web, seulement accessible depuis le réseau interne et permettant la gestion de la clientèle, des produits en stock et des commandes. La vente se fait en B2B uniquement.
 <br>L'entreprise possède actuellement un site Web statique qui lui sert de catalogue de produits.
 <br>
-<br><strong>Consignes:</strong>
+<br><strong>Consignes/Cahier des charges:</strong>
 <br>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique. 
 <br>L'entreprise veut conserver son site internet www.woodytoys.be qui sera www.wt6.ephec-ti.be dans ce cadre du projet. <br>Elle souhaite aussi un site dynamique d'e-commerce B2B qui sera b2b.wt6.ephec-ti.be et qui permettra aux revendeurs de pouvoir passer leurs commandes en relation avec une base de données.
 <br>Woody Toys veut un ERP à usage interne pour ses employés avec un accès à internet et qui portera l'adresse intranet.wt6.ephec-ti.be.
