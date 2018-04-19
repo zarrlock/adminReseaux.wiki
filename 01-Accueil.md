@@ -3,14 +3,18 @@
 <br>Le défi est de déployer une infrastructure réseau tenant compte de l’infrastructure DNS, Web, mail, VoIp et du partage de fichiers, le tout sous <a href="https://www.docker.com">Docker</a>.
 <br>
 <br>Ce petit tour d'horizon vous est proposé par Shantou François et Xavier De Beck du groupe 6.
-
 <br>
+<br>Woody Toys est une entreprise (fictive) qui conçoit et vend des jouets artisanaux en bois.
 <br>
+<br><strong>Situation actuelle:</strong>
+<br>L'entreprise dispose d'un atelier de productions, d'un entrepôt de stockage et d'un bureau administratif.
+<br>L'implantation est équipée d'internet et dispose d'un ERP Web, seulement accessible depuis le réseau interne et permettant la gestion de la clientèle, des produits en stock et des commandes. La vente se fait en B2B uniquement.
+<br>L'entreprise possède actuellement un site Web statique qui lui sert de catalogue de produits.
 <br>
-<br><h2>Infrastructure de l'entreprise "Woody Toys"</h2>
-<br>Situation actuelle:
-<br>
-<br>
+<br><strong>Consignes:</strong>
+<br>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique. 
+<br>L'entreprise veut conserver son site internet www.woodytoys.be qui sera www.wt6.ephec-ti.be dans ce cadre du projet. <br>Elle souhaite aussi un site dynamique d'e-commerce B2B qui sera b2b.wt6.ephec-ti.be et qui permettra aux revendeurs de pouvoir passer leurs commandes en relation avec une base de données.
+<br>Woody Toys veut un ERP à usage interne pour ses employés avec un accès à internet et qui portera l'adresse intranet.wt6.ephec-ti.be.
 <br>
 <br><strong>Schéma logique:</strong>
 <br>A venir.
