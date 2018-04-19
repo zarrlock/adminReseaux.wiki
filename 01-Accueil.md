@@ -25,9 +25,9 @@
 </li>
 </ul></blockquote>
 <br>
-<br><strong>Schéma logique:</strong>
+<br><strong>Schéma réseau logique:</strong>
 <br>A venir.
 <br>
-<br><strong>Schéma physique:</strong>
+<br><strong>Schéma réseau physique:</strong>
+<br>Ce schéma physique représente l'implémentation du réseau déployé avec les outils fournis par l'école, c-à-d sur les VPS OVH et dans des conteneurs Docker.
 <br>A venir.
-<br>
