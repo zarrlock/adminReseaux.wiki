@@ -15,9 +15,15 @@
 </ul></blockquote>
 <br>
 <br><blockquote><strong>Consignes/Cahier des charges:</strong>
-<br><b>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.</b> 
-<br>L'entreprise veut conserver son site internet www.woodytoys.be qui sera www.wt6.ephec-ti.be dans ce cadre du projet. <br>Elle souhaite aussi un site dynamique d'e-commerce B2B qui sera b2b.wt6.ephec-ti.be et qui permettra aux revendeurs de pouvoir passer leurs commandes en relation avec une base de données.
-<br>Woody Toys veut un ERP à usage interne pour ses employés avec un accès à internet et qui portera l'adresse intranet.wt6.ephec-ti.be.</blockquote>
+<br>
+<ul>
+<li><b>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.</b></li> 
+<br>
+<li>L'entreprise veut conserver son site internet www.woodytoys.be qui sera www.wt6.ephec-ti.be dans ce cadre du projet. <br>Elle souhaite aussi un site dynamique d'e-commerce B2B qui sera b2b.wt6.ephec-ti.be et qui permettra aux revendeurs de pouvoir passer leurs commandes en relation avec une base de données.</li>
+<br>
+<li>Woody Toys veut un ERP à usage interne pour ses employés avec un accès à internet et qui portera l'adresse intranet.wt6.ephec-ti.be.
+</li>
+</ul></blockquote>
 <br>
 <br><strong>Schéma logique:</strong>
 <br>A venir.
