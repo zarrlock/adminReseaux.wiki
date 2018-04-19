@@ -8,9 +8,11 @@
 <br><code><strong>Woody Toys est une entreprise (fictive) qui conçoit et vend des jouets artisanaux en bois.</strong></code>
 <br>
 <br><blockquote><strong>Situation actuelle:</strong>
-<br>L'entreprise dispose d'un atelier de productions, d'un entrepôt de stockage et d'un bureau administratif.
-<br>L'implantation est équipée d'internet et dispose d'un ERP Web, seulement accessible depuis le réseau interne et permettant la gestion de la clientèle, des produits en stock et des commandes. La vente se fait en B2B uniquement.
-<br>L'entreprise possède actuellement un site Web statique qui lui sert de catalogue de produits.</blockquote>
+<ul>
+<li><br>L'entreprise dispose d'un atelier de productions, d'un entrepôt de stockage et d'un bureau administratif.</li>
+<li><br>L'implantation est équipée d'internet et dispose d'un ERP Web, seulement accessible depuis le réseau interne et permettant la gestion de la clientèle, des produits en stock et des commandes. La vente se fait en B2B uniquement.</li>
+<li><br>L'entreprise possède actuellement un site Web statique qui lui sert de catalogue de produits.</li>
+</ul></blockquote>
 <br>
 <br><blockquote><strong>Consignes/Cahier des charges:</strong>
 <br>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique. 
