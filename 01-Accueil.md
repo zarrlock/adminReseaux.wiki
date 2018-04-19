@@ -1,5 +1,5 @@
 <h2>L'entreprise "Woody Toys"</h2>
-<br>La mise en pratique du cours d' <strong>"Administration système et réseaux II"</strong> de 2ème année TI de l'<a href="http://www.ephec.be/cours-du-jours/nos-formations/informatique-3">Ephec LLN</a> a pour défi de déployer une infrastructure réseau tenant compte de l’infrastructure DNS, Web, mail, VoIp et du partage de fichiers, le tout sous <a href="https://www.docker.com">Docker</a>.
+<br>Le défi est de déployer un réseau dans des conteneurs <a href="https://www.docker.com">Docker</a> tenant compte de l’infrastructure DNS, Web, mail, VoIp et du partage de fichiers.
 <br>
 <br>
 <br><code><b>Woody Toys est une entreprise (fictive) qui conçoit et vend des jouets artisanaux en bois.</b></code>
