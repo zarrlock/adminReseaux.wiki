@@ -5,7 +5,7 @@
 <br>Ce petit tour d'horizon vous est proposé par Shantou François et Xavier De Beck du groupe 6.
 <br>
 <br>
-<br><code><strong>Woody Toys est une entreprise (fictive) qui conçoit et vend des jouets artisanaux en bois.</strong></code>
+<br><code><b>Woody Toys est une entreprise (fictive) qui conçoit et vend des jouets artisanaux en bois.</b></code>
 <br>
 <br><blockquote><strong>Situation actuelle:</strong>
 <ul>
