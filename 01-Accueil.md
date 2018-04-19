@@ -19,9 +19,9 @@
 <ul>
 <li><b>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.</b></li> 
 <br>
-<li>L'entreprise veut conserver son site internet www.woodytoys.be qui sera www.wt6.ephec-ti.be dans ce cadre du projet. <br>Elle souhaite aussi un site dynamique d'e-commerce B2B qui sera b2b.wt6.ephec-ti.be et qui permettra aux revendeurs de pouvoir passer leurs commandes en relation avec une base de données.</li>
+<li>L'entreprise veut conserver son <b>site internet</b> www.woodytoys.be qui sera <b>www.wt6.ephec-ti.be</b> dans ce cadre du projet. <br>Elle souhaite aussi un <b>site dynamique d'e-commerce B2B</b> qui sera <b>b2b.wt6.ephec-ti.be</b> et qui permettra aux revendeurs de pouvoir passer leurs commandes en relation avec une base de données.</li>
 <br>
-<li>Woody Toys veut un ERP à usage interne pour ses employés avec un accès à internet et qui portera l'adresse intranet.wt6.ephec-ti.be.
+<li>Woody Toys veut un <b>ERP à usage interne</b> pour ses employés avec un accès à internet et qui portera l'adresse: <b>intranet.wt6.ephec-ti.be</b>.
 </li>
 </ul></blockquote>
 <br>
