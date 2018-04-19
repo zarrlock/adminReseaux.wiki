@@ -7,7 +7,7 @@
 <br><blockquote><strong>Situation actuelle:</strong>
 <ul>
 <li>L'entreprise dispose d'un atelier de productions, d'un entrepôt de stockage et d'un bureau administratif.</li><br>
-<li>L'implantation est équipée d'internet et dispose d'un ERP Web, seulement accessible depuis le réseau interne et permettant la gestion de la clientèle, des produits en stock et des commandes. La vente se fait en B2B uniquement.</li><br>
+<li>Les locaux sont équipés d'internet et dispose d'un ERP Web, seulement accessible depuis le réseau interne et permettant la gestion de la clientèle, des produits en stock et des commandes. La vente se fait en B2B uniquement.</li><br>
 <li>L'entreprise possède actuellement un site Web statique qui lui sert de catalogue de produits.</li>
 </ul></blockquote>
 <br>
