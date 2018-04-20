@@ -33,8 +33,7 @@
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.4-Mission-1---objectifs-%C3%A0-atteindre">03.4 Objectifs</a>
 </li>
 <li><a href=><strong>04 Annexe</strong></a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.1-Remerciements">04.1 Remerciements</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-A-Propos">04.2 A Propos et remerciements</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Mentions-l%C3%A9gales-et-CGU">04.3 Mentions légales et CGU</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Mentions-l%C3%A9gales-et-CGU">04.1 Mentions légales et CGU</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-A-Propos">04.2 A Propos _Mercis</a>
 </li>
 
