@@ -28,7 +28,7 @@
 </li>
 <li><strong>03 Extras</strong>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.1-Documentations">03.1 Documentations</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-FAQ">03.2 FAQ</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.2-FAQ">03.2 FAQ</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.3-Bonus-%7C-Objectifs">03.3 Bonus | Objectifs</a>
 </li>
 <li><strong>04 Annexe</strong>
