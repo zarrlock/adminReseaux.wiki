@@ -6,7 +6,7 @@
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.1.1-Miss.-0:-Config-ssh">02.1.1 Miss. 0 - Config ssh</a>
 <br>
 <br>
-<a href="https://github.com/zarrlock/adminReseaux/wiki/02.2-Mission-1:-Web-et-DNS">02.2 Mission 1: Web et DNS</a>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/02.2-Mission-1:-Web-et-DNS">02.2 Mission 1: Web | DNS</a>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.2.1-Miss.1---Rapport-client">02.2.1 Miss.1 - Rapport client</a>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.2.2-Miss.1---Rapport-tech">02.2.2 Miss.1 - Rapport tech</a>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.2.3-Miss.1---Config-Web">02.2.3 Miss.1 - Config Web</a>
