@@ -29,7 +29,7 @@
 <li><a href=><strong>03 Extras</strong></a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.1-Documentations">03.1 Documentations</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-FAQ">03.2 FAQ</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Bonus">03.3 Bonus | Objectifs</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.3-Bonus-%7C-Objectifs">03.3 Bonus | Objectifs</a>
 </li>
 <li><a href=><strong>04 Annexe</strong></a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Mentions-l%C3%A9gales-et-CGU">04.1 Mentions légales et CGU</a>
