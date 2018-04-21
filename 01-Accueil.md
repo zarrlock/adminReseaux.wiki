@@ -3,7 +3,7 @@
 <br>
 <br>
 <br><b>Woody Toys est une entreprise qui conçoit et vend des jouets artisanaux en bois.</b>
-<br>Les responsables de Woody Toys souhaitent renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.
+<br>Les responsables de Woody Toys souhaitent renouveler leur infrastructure réseau en la délocalisant chez un consultant informatique.
 <br>
 <br><blockquote><strong>Situation actuelle:</strong>
 <ul>
