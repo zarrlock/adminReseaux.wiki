@@ -16,10 +16,10 @@
 <br><blockquote><strong>Consignes/Cahier des charges:</strong>
 <br>
 <ul>
-<li>L'entreprise veut conserver son <b>site internet</b> www.woodytoys.be qui sera <b>www.wt6.ephec-ti.be</b> dans ce cadre du projet.</li>
-<br><li>Elle souhaite aussi un <b>site dynamique d'e-commerce B2B</b> qui sera <b>b2b.wt6.ephec-ti.be</b> qui sera en relation avec une base de données. Ce site permettra aux revendeurs de pouvoir passer leurs commandes.</li>
+<li>L'entreprise veut conserver son <b>site internet</b> www.woodytoys.be (fictif) qui sera à l'adresse: <b>www.wt6.ephec-ti.be</b> (réelle).</li>
+<br><li>Elle souhaite aussi un <b>site dynamique d'e-commerce B2B</b> b2b.woodytoys.be (fictif) qui sera <b>b2b.wt6.ephec-ti.be</b> (réel). Ce site sera en relation avec une base de données et permettra aux revendeurs de pouvoir passer leurs commandes.</li>
 <br>
-<li>Woody Toys veut un <b>ERP à usage interne</b> pour ses employés avec un accès à internet et qui portera l'adresse: <b>intranet.wt6.ephec-ti.be</b>.
+<li>Woody Toys veut un <b>ERP à usage interne</b> pour ses employés,avec un accès à internet, intranet.woodytoys.be (fictif) et qui portera le nom suivant: <b>intranet.wt6.ephec-ti.be</b> (réel).
 </li>
 </ul></blockquote>
 <br>
