@@ -3,7 +3,7 @@
 <br>
 <br>
 <br><b>Woody Toys est une entreprise qui conçoit et vend des jouets artisanaux en bois.</b>
-<br>L'équipe de Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.
+<br>Les responsables de Woody Toys souhaitent renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.
 <br>
 <br><blockquote><strong>Situation actuelle:</strong>
 <ul>
@@ -17,9 +17,9 @@
 <br>
 <ul>
 <li>L'entreprise veut conserver son <b>site internet</b> www.woodytoys.be (fictif) qui sera à l'adresse: <b>www.wt6.ephec-ti.be</b> (réelle).</li>
-<br><li>Elle souhaite aussi un <b>site dynamique d'e-commerce B2B</b> b2b.woodytoys.be (fictif) qui sera <b>b2b.wt6.ephec-ti.be</b> (réel). Ce site sera en relation avec une base de données et permettra aux revendeurs de pouvoir passer leurs commandes.</li>
+<br><li>Elle désire aussi un <b>site dynamique d'e-commerce B2B</b> b2b.woodytoys.be (fictif) qui sera <b>b2b.wt6.ephec-ti.be</b> (réel). Ce site sera en relation avec une base de données et permettra aux revendeurs de pouvoir passer leurs commandes.</li>
 <br>
-<li>Woody Toys veut un <b>ERP à usage interne</b> pour ses employés,avec un accès à internet, intranet.woodytoys.be (fictif) et qui portera le nom suivant: <b>intranet.wt6.ephec-ti.be</b> (réel).
+<li>L'équipe a besoin d'un <b>ERP à usage interne</b> pour ses employés,avec un accès à internet, intranet.woodytoys.be (fictif) et qui portera le nom suivant: <b>intranet.wt6.ephec-ti.be</b> (réel).
 </li>
 </ul></blockquote>
 <br>
