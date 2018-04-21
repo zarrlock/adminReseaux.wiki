@@ -1,5 +1,5 @@
 <h2>L'entreprise "Woody Toys"</h2>
-<br>Le défi est de déployer un réseau dans des conteneurs <a href="https://www.docker.com">Docker</a> tenant compte de l’infrastructure DNS, Web, mail, VoIp et du partage de fichiers.
+<br>Au travers de ce projet pratique, le défi est de déployer un réseau informatique dans des conteneurs <a href="https://www.docker.com">Docker</a> en tenant compte des éléments suivants: DNS, Web, mail, VoIp, partage de fichiers.
 <br>
 <br>
 <br><code><b>Woody Toys est une entreprise (fictive) qui conçoit et vend des jouets artisanaux en bois.</b></code>
