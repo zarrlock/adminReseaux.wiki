@@ -3,6 +3,7 @@
 <br>
 <br>
 <br><code><b>Woody Toys est une entreprise qui conçoit et vend des jouets artisanaux en bois.</b></code>
+<br><b>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.</b>
 <br>
 <br><blockquote><strong>Situation actuelle:</strong>
 <ul>
@@ -15,8 +16,6 @@
 <br><blockquote><strong>Consignes/Cahier des charges:</strong>
 <br>
 <ul>
-<li><b>L'entreprise Woody Toys souhaite renouveler son infrastructure réseau en la délocalisant chez un consultant informatique.</b></li> 
-<br>
 <li>L'entreprise veut conserver son <b>site internet</b> www.woodytoys.be qui sera <b>www.wt6.ephec-ti.be</b> dans ce cadre du projet. <br>Elle souhaite aussi un <b>site dynamique d'e-commerce B2B</b> qui sera <b>b2b.wt6.ephec-ti.be</b> qui sera en relation avec une base de données. Ce site permettra aux revendeurs de pouvoir passer leurs commandes.</li>
 <br>
 <li>Woody Toys veut un <b>ERP à usage interne</b> pour ses employés avec un accès à internet et qui portera l'adresse: <b>intranet.wt6.ephec-ti.be</b>.
