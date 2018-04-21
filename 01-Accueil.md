@@ -9,7 +9,7 @@
 <li>L'entreprise dispose d'un atelier de productions, d'un entrepôt de stockage et d'un bureau administratif.</li><br>
 <li>Les locaux sont équipés d'internet et d'un ERP (Enterprise Resource Planing) Web interne; ce dernier permet la gestion de la clientèle, du stock, des factures et des commandes.
 <br>La vente se fait en B2B uniquement (de revendeurs à revendeurs).</li><br>
-<li>La société possède actuellement un site Web statique qui lui sert de catalogue en ligne.</li>
+<li>La société possède actuellement un site Web statique qui lui sert de carte de visites et de catalogue de leurs produits.</li>
 </ul></blockquote>
 <br>
 <br><blockquote><strong>Consignes/Cahier des charges:</strong>
