@@ -1,5 +1,8 @@
 <ul>
-<li><a href="https://github.com/zarrlock/adminReseaux/wiki/01-Accueil"><strong>01 Accueil</strong></a></li>
+<li>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/01-Accueil"><strong>01 Accueil</strong></a>
+<a href="https://github.com/zarrlock/adminReseaux/wiki/01.1-Planning">01.1 Planning</a>
+</li>
 <li><strong>02 Missions</strong>
 <br>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.1-Mission-0:-Intro-%C3%A0-VPS,-Docker-et-ssh">02.1 Mission 0: VPS-Docker-ssh</a>
