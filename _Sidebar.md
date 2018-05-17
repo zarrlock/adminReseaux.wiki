@@ -34,7 +34,7 @@
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/03.3-Bonus-%7C-Objectifs">03.3 Bonus | Objectifs</a>
 </li>
 <li><strong>04 Annexe</strong>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.3-Mentions-l%C3%A9gales-et-CGU">04.1 Mentions légales et CGU</a>
+<br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.1-Mentions-l%C3%A9gales-et-CGU">04.1 Mentions légales et CGU</a>
 <br><a href="https://github.com/zarrlock/adminReseaux/wiki/04.2-Mercis-%7C-A-propos">04.2 Mercis | A propos</a>
 </li>
 
